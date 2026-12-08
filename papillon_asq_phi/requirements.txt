@@ -1,0 +1,10 @@
+# Pinned to the versions the notebook was developed/tested against (Python 3.12)
+dspy==3.4.1
+litellm==1.106.2
+pandas==3.0.2
+numpy==2.4.4
+requests
+tqdm
+nbformat
+nbconvert
+ipykernel

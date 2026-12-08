@@ -1,0 +1,20 @@
+nohup: ignoring input
+[09:42:42] stage=main pass=1/3 workers=4
+local model endpoint: http://gpunode1:11434/v1
+[NbConvertApp] Converting notebook papillon_asq_phi.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 709653 bytes to runs/main/executed.ipynb
+[13:06:29] stage=main rc=0 unresolved_errors=2
+[13:06:59] stage=main pass=2/3 workers=4
+local model endpoint: http://gpunode1:11434/v1
+[NbConvertApp] Converting notebook papillon_asq_phi.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 61352 bytes to runs/main/executed.ipynb
+[13:07:26] stage=main rc=0 unresolved_errors=1
+[13:07:56] stage=main pass=3/3 workers=4
+local model endpoint: http://gpunode1:11434/v1
+[NbConvertApp] Converting notebook papillon_asq_phi.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 61092 bytes to runs/main/executed.ipynb
+[13:08:02] stage=main rc=0 unresolved_errors=1
+STOP: stage main still has errors or no summary after 3 passes. Lower WORKERS (try 2) and rerun.

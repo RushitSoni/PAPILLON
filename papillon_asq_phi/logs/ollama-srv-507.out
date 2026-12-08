@@ -1,0 +1,2 @@
+Ollama serving at gpunode1:11434
+slurmstepd: error: *** JOB 507 ON gpunode1 CANCELLED AT 2026-10-22T20:12:02 ***

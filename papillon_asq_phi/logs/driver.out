@@ -1,0 +1,5 @@
+nohup: ignoring input
+local model endpoint: http://gpunode1:11434/v1
+[NbConvertApp] Converting notebook papillon_asq_phi.ipynb to notebook
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+[NbConvertApp] Writing 100177 bytes to runs/smoke/executed.ipynb
