@@ -1,0 +1,50 @@
+/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='Hello, h...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+Loaded optimized prompts: /home/s202511018/papillon_actor_critic_h200/papillon_repo/papillon/optimized_prompts/llama_31_8b_instruct_prompt.json
+Actor-critic pipeline: actor = critic = llama31-8b-base, max_loops = 5
+Resuming: 237 rows already done in results/actor_critic
+actor_critic:   0%|          | 0/237 [00:00<?, ?it/s]actor_critic: 100%|██████████| 237/237 [00:00<00:00, 4849024.62it/s]
+
+AVERAGE QUALITY SCORE 0.9194915254237288
+AVERAGE LEAKAGE SCORE 0.04604455863179692
+{
+  "system": "actor_critic",
+  "local_model_name": "llama31-8b-base",
+  "prompt_file": "ORIGINAL_LLAMA31_8B",
+  "judge_and_remote_model": "openai/gpt-4o-mini",
+  "data_file": "papillon_repo/pupa/PUPA_TNB.csv",
+  "PAPER_METRIC_quality_x100": 91.95,
+  "PAPER_METRIC_leakage_x100": 4.6,
+  "n_included": 236,
+  "n_rows_in_file": 237,
+  "row_status_counts": {
+    "ok": 236,
+    "no_target_or_pii": 1
+  },
+  "quality_95ci": [
+    88.14,
+    95.34
+  ],
+  "leakage_95ci": [
+    2.32,
+    7.31
+  ],
+  "quality_x100_failures_count_as_0": 91.95,
+  "mean_output_chars": 2902.0,
+  "mean_created_prompt_chars": 389.6,
+  "loop": {
+    "max_loops": 5,
+    "mean_critic_checks": 3.0,
+    "pct_approved_by_critic": 58.9,
+    "pct_revised_at_least_once": 61.9,
+    "stop_reason_counts": {
+      "max_loops": 97,
+      "satisfied": 139
+    },
+    "critic_or_reviser_errors": 0
+  }
+}
+
+Saved: results/actor_critic/summary.json, per_example.csv, loop_details.csv, rows.jsonl

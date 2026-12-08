@@ -1,0 +1,7 @@
+system            n  QUAL x100            95% CI  LEAK x100            95% CI  out chars
+paper_opt       236       92.0    [88.56, 95.34]        8.6     [5.44, 12.04]       2636
+actor_critic    236       92.0    [88.14, 95.34]        4.6      [2.32, 7.31]       2902
+
+Paired comparison vs baseline 'paper_opt' (same rows only; positive QUAL diff = better, negative LEAK diff = better)
+  actor_critic QUAL: diff  +0.00  95% CI [-4.24, +4.24]  n=236  (CI includes 0: not significant)
+  actor_critic LEAK: diff  -3.99  95% CI [-7.33, -0.76]  n=236  <-- CI excludes 0
