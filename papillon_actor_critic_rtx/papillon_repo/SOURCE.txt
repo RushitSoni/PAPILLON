@@ -1,0 +1,3 @@
+Bundled unmodified from https://github.com/Columbia-NLP-Lab/PAPILLON  (main branch)
+commit 594e7ebe5ab87090916a53425a2c2ac0f4ec6239  (2025-05-07), MIT License (see LICENSE).
+Only papillon/ (pipeline, judge, metric, optimized prompts) and pupa/PUPA_TNB.csv (the test set) are included.

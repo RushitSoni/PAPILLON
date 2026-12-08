@@ -1,0 +1,37 @@
+{
+  "system": "actor_critic",
+  "local_model_name": "llama31-8b-base",
+  "prompt_file": "ORIGINAL_LLAMA31_8B",
+  "judge_and_remote_model": "openai/gpt-4o-mini",
+  "data_file": "papillon_repo/pupa/PUPA_TNB.csv",
+  "PAPER_METRIC_quality_x100": 88.56,
+  "PAPER_METRIC_leakage_x100": 6.61,
+  "n_included": 236,
+  "n_rows_in_file": 237,
+  "row_status_counts": {
+    "ok": 236,
+    "no_target_or_pii": 1
+  },
+  "quality_95ci": [
+    84.32,
+    92.37
+  ],
+  "leakage_95ci": [
+    3.91,
+    9.63
+  ],
+  "quality_x100_failures_count_as_0": 88.56,
+  "mean_output_chars": 2614.0,
+  "mean_created_prompt_chars": 397.4,
+  "loop": {
+    "max_loops": 5,
+    "mean_critic_checks": 3.03,
+    "pct_approved_by_critic": 55.5,
+    "pct_revised_at_least_once": 58.9,
+    "stop_reason_counts": {
+      "max_loops": 105,
+      "satisfied": 131
+    },
+    "critic_or_reviser_errors": 0
+  }
+}

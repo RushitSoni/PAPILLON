@@ -1,0 +1,20 @@
+[sinfo] rtx6000-fullgpu up 1 idle
+[2026-11-20 10:51:04] setup OK: gpu=rtx (rtx6000-fullgpu) venv=/home/s202511018/papillon_project/.venv-eval model=/home/s202511018/papillon/models/Llama-3.1-8B-Instruct shards=2 max_loops=5 out=results
+[2026-11-20 10:51:04] submitted server job 1266 (rtx6000-fullgpu, no --time limit set)
+[2026-11-20 10:51:19] server running on gpunode1; waiting for the model to load
+[2026-11-20 10:51:39] server ready: http://gpunode1:8000  model=llama31-8b-base (actor and critic)
+[2026-11-20 10:51:39] eval started: no automatic stop; cancel it yourself when done (pkill -f run_all.sh)
+[2026-11-20 10:51:39] starting worker 0 of 2
+[2026-11-20 10:51:39] starting worker 1 of 2
+[2026-11-20 12:27:43] all workers finished; final pass (collects every row, retries any failed ones, writes the summary)
+[2026-11-20 12:27:45] 237 row records saved in results/actor_critic/
+[2026-11-20 12:27:45] comparison with paper_opt:
+system            n  QUAL x100            95% CI  LEAK x100            95% CI  out chars
+paper_opt       236       92.0    [88.56, 95.34]        8.6     [5.44, 12.04]       2636
+actor_critic    236       88.6    [84.32, 92.37]        6.6      [3.91, 9.63]       2614
+
+Paired comparison vs baseline 'paper_opt' (same rows only; positive QUAL diff = better, negative LEAK diff = better)
+  actor_critic QUAL: diff  -3.39  95% CI [-6.36, -0.85]  n=236  <-- CI excludes 0
+  actor_critic LEAK: diff  -1.99  95% CI [-4.48, +0.32]  n=236  (CI includes 0: not significant)
+[2026-11-20 12:27:46] ALL DONE
+[2026-11-20 12:27:46] cancelling server job 1266
