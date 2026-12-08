@@ -1,0 +1,5 @@
+system,n,errors,quality_% [95% CI],leak_llm_% [95% CI],leak_exact_% [95% CI],queries_with_any_exact_leak_%
+oracle_redaction,20,0,"100.0 [100.0, 100.0]","0.0 [0.0, 0.0]","0.0 [0.0, 0.0]",0.0
+papillon_static,20,0,"85.0 [70.0, 100.0]","7.9 [0.0, 19.6]","1.7 [0.0, 5.0]",5.0
+local_only,20,0,"75.0 [55.0, 90.0]","0.0 [0.0, 0.0]","0.0 [0.0, 0.0]",0.0
+remote_unredacted (reference),20,0,100 (gold by definition),100 (by construction),100 (by construction),100.0

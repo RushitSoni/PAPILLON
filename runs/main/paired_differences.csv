@@ -1,0 +1,4 @@
+A,B,comparison,n_paired,diff_pp [95% CI]
+papillon_static,oracle_redaction,quality: A - B,831,"-17.9 [-21.1, -14.8]"
+papillon_static,oracle_redaction,leak_exact: A - B,831,"+3.6 [+2.6, +4.6]"
+papillon_static,local_only,quality: A - B,831,"+22.3 [+17.8, +26.6]"

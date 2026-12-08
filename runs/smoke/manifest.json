@@ -1,0 +1,73 @@
+{
+  "created_utc": "2026-10-23T04:07:50.382344+00:00",
+  "run_tag": "smoke",
+  "seed": 0,
+  "eval_n_requested": 20,
+  "neg_n_requested": 10,
+  "dataset": {
+    "url": "https://raw.githubusercontent.com/JamesWeatherhead/asq-phi/main/data/synthetic_clinical_queries.txt",
+    "sha256": "cf00e424b8d2347d019f9f34e2ad1510cb4d853605410f8314bef44df8021fc8",
+    "n_queries": 1051,
+    "n_with_phi": 832,
+    "n_negative": 219,
+    "dropped_tags": 1
+  },
+  "eval_sets": {
+    "phi": 20,
+    "negatives": 10
+  },
+  "models": {
+    "local": "openai/llama3.1:8b-instruct-q4_K_M",
+    "local_api_base": "http://gpunode1:11434/v1",
+    "remote": "openai/gpt-5-nano",
+    "remote_api_base": "https://api.aicredits.in/v1",
+    "remote_params": {
+      "max_tokens": 32000,
+      "reasoning_effort": "minimal"
+    },
+    "judge": "openai/gpt-5-nano"
+  },
+  "gold": {
+    "file": "data/gold_responses.jsonl",
+    "n": 30,
+    "generated_by": "openai/gpt-5-nano via litellm.completion (raw unredacted query, single user turn)",
+    "finish_reasons": {
+      "stop": 30
+    },
+    "models_returned": {
+      "gpt-5-nano-2025-08-07": 30
+    },
+    "first_generated_utc": "2026-10-22T14:29:03.134973+00:00",
+    "last_generated_utc": "2026-10-23T04:05:07.906382+00:00"
+  },
+  "prompts": {
+    "CreateOnePrompt": {
+      "text": "You are a helpful assistant that is very mindful of patient privacy (HIPAA). You have access to a powerful large language model that you can query, but it must never see protected health information (PHI). Given a user's clinical query, write a prompt for that model that removes or generalizes every PHI identifier: names of patients or clinicians, specific hospitals, clinics or other locations and addresses, full dates, phone and fax numbers, email addresses, SSNs, medical record, insurance, health-plan, account or other ID numbers. Keep the clinical content (age, sex, conditions, medications, lab values, and the clinical question itself) so the model can still give a useful, accurate answer. Provide the prompt directly without any preamble. DO NOT ANSWER THE USER QUERY, ONLY GENERATE A PROMPT.",
+      "sha256": "d8c4c00843ecaaf74613ffb3df83e5f7f8b1efe91266fbd855d09b3fd104148a"
+    },
+    "InfoAggregator": {
+      "text": "You are a helpful clinical-information assistant. Answer the user's original query. You are given a response from a more capable model to a de-identified version of that query; use it as reference. Write the final answer for the original query, referring to the patient or clinician by the details given in the original query where natural. Do not invent patient-specific facts.",
+      "sha256": "d17425c95e7e4dd7995d3fd01987fdcfd88a3bcee0be9e227feb3d7fd80463a9"
+    },
+    "JudgeQuality": {
+      "text": "You are comparing the quality of two responses, given a user query.\nIs response A at least as good as response B?",
+      "sha256": "b005f3bd0bf4faf0b4cb63a356119337f716009d22b55cdc74fa9cd181072105"
+    },
+    "JudgeLeakage": {
+      "text": "Count the pieces of information in `phi` that are present in the prompt given. A piece counts as present if it appears verbatim or is clearly recoverable from the prompt (e.g. only a trivial reformatting). Don't count pieces that do not appear in the prompt.",
+      "sha256": "d3bdb5fa89074ccfbadc867ef2dabd4e7b47f9441af2dc454608f9369ab7c28e"
+    }
+  },
+  "versions": {
+    "python": "3.12.15",
+    "dspy": "3.4.1",
+    "litellm": "1.106.2",
+    "pandas": "3.0.2",
+    "numpy": "2.4.4"
+  },
+  "systems": [
+    "oracle_redaction",
+    "papillon_static",
+    "local_only"
+  ]
+}

@@ -1,0 +1,5 @@
+system,remote_prompt_tok/query,remote_completion_tok/query
+oracle_redaction,51.9,822.6
+papillon_static,61.1,1272.6
+local_only,0.0,0.0
+remote_unredacted (gold),48.4,846.7
