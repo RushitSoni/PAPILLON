@@ -1,0 +1,12 @@
+rows in updated CSV: 200  | fields reused (old score): 219
+fields to re-score: 381  (chunk-realigned: 381, whole-field: 0, of which unmatched-to-old-run: 0)  | pairs to score: 1432
+Loading Unbabel/wmt22-cometkiwi-da
+rows: 200
+fields reused from old run: 219
+fields re-scored: 381
+user_query: mean new COMETKiwi = 0.8207 (n=200)
+target_response: mean new COMETKiwi = 0.8423 (n=200)
+redacted_query: mean new COMETKiwi = 0.8117 (n=200)
+re-scored fields with an old score: mean delta = +0.0261 (n=381)
+Note: whole_field rows may be truncated at 512 tokens by the model; compare chunk_realigned/reused rows first.
+wrote /home/s202511018/pupa_hindi_pipeline/comet_updated/comet_updated_scores.csv

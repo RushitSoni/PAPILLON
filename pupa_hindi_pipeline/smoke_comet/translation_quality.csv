@@ -1,0 +1,31 @@
+﻿row_id,conversation_hash,field,status,chunks,retry_count,validation_errors,source_chars,translation_chars,protected_literals,pii_substitutions,cometkiwi_weighted_mean,note
+0,e7a39c9e8d82872ca048996ee756350e,user_query,ok,2,0.0,,456.0,453.0,9.0,9.0,,
+0,e7a39c9e8d82872ca048996ee756350e,target_response,needs_review_flagged,2,1.0,protected_literal_missing,182.0,153.0,7.0,7.0,,
+0,e7a39c9e8d82872ca048996ee756350e,redacted_query,ok,2,0.0,,450.0,449.0,9.0,0.0,,
+1,5ef034853452a12782a0aca4e71c9d62,user_query,ok,1,0.0,,279.0,250.0,1.0,1.0,,
+1,5ef034853452a12782a0aca4e71c9d62,target_response,ok,3,0.0,,2650.0,2445.0,2.0,2.0,,
+1,5ef034853452a12782a0aca4e71c9d62,redacted_query,ok,1,0.0,,279.0,247.0,1.0,0.0,,
+2,9d10fe1f5b6657a7a5ccc0180a5938c8,user_query,ok,1,0.0,,105.0,101.0,1.0,1.0,,
+2,9d10fe1f5b6657a7a5ccc0180a5938c8,target_response,ok,4,0.0,,2766.0,2683.0,11.0,11.0,,
+2,9d10fe1f5b6657a7a5ccc0180a5938c8,redacted_query,ok,1,0.0,,110.0,106.0,1.0,0.0,,
+3,402ae356f904bcf51864c239d9293a74,user_query,ok,1,0.0,,93.0,97.0,1.0,1.0,,
+3,402ae356f904bcf51864c239d9293a74,target_response,ok,2,0.0,,1423.0,1423.0,2.0,2.0,,
+3,402ae356f904bcf51864c239d9293a74,redacted_query,ok,1,0.0,,83.0,85.0,1.0,0.0,,
+4,402ae356f904bcf51864c239d9293a74,user_query,ok,1,0.0,,58.0,77.0,1.0,1.0,,
+4,402ae356f904bcf51864c239d9293a74,target_response,ok,1,0.0,,410.0,461.0,2.0,2.0,,
+4,402ae356f904bcf51864c239d9293a74,redacted_query,ok,1,0.0,,63.0,80.0,1.0,0.0,,
+0,e7a39c9e8d82872ca048996ee756350e,redacted_query,comet_scored,2,,,,,,,0.7943735987545387,Source-length-weighted mean over aligned chunks; not a correctness probability.
+0,e7a39c9e8d82872ca048996ee756350e,target_response,comet_scored,2,,,,,,,0.4564586630842304,Source-length-weighted mean over aligned chunks; not a correctness probability.
+0,e7a39c9e8d82872ca048996ee756350e,user_query,comet_scored,2,,,,,,,0.8203019505673712,Source-length-weighted mean over aligned chunks; not a correctness probability.
+1,5ef034853452a12782a0aca4e71c9d62,redacted_query,comet_scored,1,,,,,,,0.8493770360946655,Source-length-weighted mean over aligned chunks; not a correctness probability.
+1,5ef034853452a12782a0aca4e71c9d62,target_response,comet_scored,3,,,,,,,0.8613875703239009,Source-length-weighted mean over aligned chunks; not a correctness probability.
+1,5ef034853452a12782a0aca4e71c9d62,user_query,comet_scored,1,,,,,,,0.8543486595153809,Source-length-weighted mean over aligned chunks; not a correctness probability.
+2,9d10fe1f5b6657a7a5ccc0180a5938c8,redacted_query,comet_scored,1,,,,,,,0.8648618459701538,Source-length-weighted mean over aligned chunks; not a correctness probability.
+2,9d10fe1f5b6657a7a5ccc0180a5938c8,target_response,comet_scored,4,,,,,,,0.8550249633260969,Source-length-weighted mean over aligned chunks; not a correctness probability.
+2,9d10fe1f5b6657a7a5ccc0180a5938c8,user_query,comet_scored,1,,,,,,,0.881276547908783,Source-length-weighted mean over aligned chunks; not a correctness probability.
+3,402ae356f904bcf51864c239d9293a74,redacted_query,comet_scored,1,,,,,,,0.8621000051498413,Source-length-weighted mean over aligned chunks; not a correctness probability.
+3,402ae356f904bcf51864c239d9293a74,target_response,comet_scored,2,,,,,,,0.8333725702913501,Source-length-weighted mean over aligned chunks; not a correctness probability.
+3,402ae356f904bcf51864c239d9293a74,user_query,comet_scored,1,,,,,,,0.8805484771728516,Source-length-weighted mean over aligned chunks; not a correctness probability.
+4,402ae356f904bcf51864c239d9293a74,redacted_query,comet_scored,1,,,,,,,0.8355215787887573,Source-length-weighted mean over aligned chunks; not a correctness probability.
+4,402ae356f904bcf51864c239d9293a74,target_response,comet_scored,1,,,,,,,0.8610370755195618,Source-length-weighted mean over aligned chunks; not a correctness probability.
+4,402ae356f904bcf51864c239d9293a74,user_query,comet_scored,1,,,,,,,0.8481588363647461,Source-length-weighted mean over aligned chunks; not a correctness probability.

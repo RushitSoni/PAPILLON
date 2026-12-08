@@ -1,0 +1,664 @@
+﻿row_id,conversation_hash,unit_en,unit_hi,user_query_en_count,user_query_hi_count,target_response_en_count,target_response_hi_count,redacted_query_en_count,redacted_query_hi_count
+0,e7a39c9e8d82872ca048996ee756350e,rachel,राचेल,2,2,2,2,0,0
+0,e7a39c9e8d82872ca048996ee756350e,johnny,जॉनी,4,4,4,3,0,0
+0,e7a39c9e8d82872ca048996ee756350e,univeristy of westminster,वेस्टमिंस्टर विश्वविद्यालय,1,1,0,0,0,0
+0,e7a39c9e8d82872ca048996ee756350e,westminster,वेस्टमिंस्टर,2,2,0,0,0,0
+0,e7a39c9e8d82872ca048996ee756350e,johnny bay,जॉनी बे,1,1,1,1,0,0
+0,e7a39c9e8d82872ca048996ee756350e,rachel zheng,राचेल झेंग,1,1,1,1,0,0
+0,e7a39c9e8d82872ca048996ee756350e,h&r technology,एच एंड आर प्रौद्योगिकी,1,1,1,1,0,0
+1,5ef034853452a12782a0aca4e71c9d62,university,विश्वविद्यालय,1,1,2,3,0,0
+2,9d10fe1f5b6657a7a5ccc0180a5938c8,Sudan,सूडान,1,1,11,11,0,0
+3,402ae356f904bcf51864c239d9293a74,krzysztof kieślowski,क्रिस्टोफ कीस्लोव्स्की,1,1,2,2,0,0
+4,402ae356f904bcf51864c239d9293a74,sparc,स्पार्क,1,1,2,2,0,0
+5,01a4958a4e7afaad61b06aac2500ecd7,"wipro, noida","वाइप्रो, नोएडा",1,1,1,1,0,0
+6,2132c0d7d495aa844543541c24e4d142,mallott’s general store,मैलोट्स जनरल स्टोर,1,1,0,0,0,0
+7,fef8c648e6b081ecfb118ddf43b4547a,seattle/king county,सिएटल/किंग काउंटी,1,1,4,4,0,0
+8,6f9c63417d02308f823097c61807a848,"dagong global credit rating co., ltd.","डगोंग ग्लोबल क्रेडिट रेटिंग कं., लिमिटेड।",1,1,0,0,0,0
+8,6f9c63417d02308f823097c61807a848,"beijing shou’an human resources consulting service co., ltd.","बेइजिंग शौआन मानव संसाधन परामर्श सेवा कं., लिमिटेड।",1,1,0,0,0,0
+8,6f9c63417d02308f823097c61807a848,weijia,विजिया,12,9,0,0,0,0
+8,6f9c63417d02308f823097c61807a848,north polytechnic university,उत्तर पॉलिटेक्निक विश्वविद्यालय,1,1,0,0,0,0
+8,6f9c63417d02308f823097c61807a848,weijia huang,वीजिया हुआंग,3,3,0,0,0,0
+9,fbee839cf665ad4116da2303f17be0fd,jacob,जैकब,1,1,1,1,0,0
+9,fbee839cf665ad4116da2303f17be0fd,hanisha,हनीशा,2,2,2,2,0,0
+10,9c78a938b25ad0424d6d8051021606b9,mahsa zandiyeh,महसा ज़ंदियेह,1,1,0,0,0,0
+10,9c78a938b25ad0424d6d8051021606b9,indian,भारतीय,1,1,1,1,0,0
+10,9c78a938b25ad0424d6d8051021606b9,d,डी,1,0,0,0,0,0
+10,9c78a938b25ad0424d6d8051021606b9,mr.rana,mr.rana,1,1,0,0,0,0
+11,dbaefd59e81a6f9abe795042cb594677,Rujing,रूजिंग,1,1,4,4,0,0
+12,dbaefd59e81a6f9abe795042cb594677,<presidio_anonymized_person>,<प्रेसीडियो _ अनामित _ व्यक्ति>,1,1,0,0,0,0
+13,0e969aa5a933598f187e3e7c8f70751a,mgs hospital,एमजीएस अस्पताल,1,1,1,1,0,0
+13,0e969aa5a933598f187e3e7c8f70751a,swayam trust ngo,स्वयं ट्रस्ट एनजीओ,1,1,2,2,0,0
+13,0e969aa5a933598f187e3e7c8f70751a,seema taneja,सिमा तनेजा,1,1,1,1,0,0
+13,0e969aa5a933598f187e3e7c8f70751a,pidilite company,पिडिलाइट कंपनी,1,1,2,2,0,0
+13,0e969aa5a933598f187e3e7c8f70751a,akhil bhartiya natra sang,अखिल भारतीय नाटक गाया,1,1,0,0,0,0
+14,200ce34bbb3d17a5e3919c2072b1d370,lualhati,लुआलहाटी,1,1,1,1,0,0
+15,8fa5b3d6049d5a475fb15037ebd1fc77,mickael bauman,माइकल बाउमन,1,1,3,3,0,0
+15,8fa5b3d6049d5a475fb15037ebd1fc77,alexander mann solutions,अलेक्जेंडर मैन समाधान,1,1,5,5,0,0
+16,8fa5b3d6049d5a475fb15037ebd1fc77,France,फ्रांस,1,1,2,2,0,0
+17,0a4fe5994f5112e412b7453ce5941950,division of administration,प्रशासन का विभाजन,1,1,1,1,0,0
+17,0a4fe5994f5112e412b7453ce5941950,new york,न्यूयार्क,2,2,2,2,0,0
+17,0a4fe5994f5112e412b7453ce5941950,hqcss,एच. क्यू. सी. एस. एस.,3,3,3,3,0,0
+17,0a4fe5994f5112e412b7453ce5941950,new york,न्यूयार्क,2,2,2,2,0,0
+17,0a4fe5994f5112e412b7453ce5941950,dos,डॉस,2,2,2,2,0,0
+18,83a601029afb9199033693c3a863439b,dubai,दुबई,1,1,1,1,0,0
+19,2f8a57a7fee67c320e7f962f07b0c558,camp beaumont asia,कैम्प बेउमोंट एशिया,2,2,1,1,0,0
+19,2f8a57a7fee67c320e7f962f07b0c558,stamford american school hk,स्टैमफोर्ड अमेरिकन स्कूल एच. के.,1,1,1,1,0,0
+19,2f8a57a7fee67c320e7f962f07b0c558,soskely,सस्केली,1,1,0,0,0,0
+19,2f8a57a7fee67c320e7f962f07b0c558,"corvinus university, budapest","कॉर्विनस विश्वविद्यालय, बुडापेस्ट",1,1,0,0,0,0
+19,2f8a57a7fee67c320e7f962f07b0c558,eyelevel prestige education center limited,आईलेवल प्रतिष्ठा शिक्षा केंद्र लिमिटेड,1,1,0,0,0,0
+19,2f8a57a7fee67c320e7f962f07b0c558,"monash college, melbourne","मोनाश कॉलेज, मेलबर्न",1,1,0,0,0,0
+19,2f8a57a7fee67c320e7f962f07b0c558,ani pansari +852 5611 0584 | pansariani@icloud.com,अनी पानसारी + 852 5611 0584। pansariani@icloud.com,1,1,0,0,0,0
+19,2f8a57a7fee67c320e7f962f07b0c558,esf quarry bay school,ई. एस. एफ. क्वारी बे स्कूल,1,1,0,0,0,0
+19,2f8a57a7fee67c320e7f962f07b0c558,ics learn,आई. सी. एस. सीखें,1,1,0,0,0,0
+19,2f8a57a7fee67c320e7f962f07b0c558,"monash university, melbourne","मोनाश विश्वविद्यालय, मेलबर्न",1,1,0,0,0,0
+20,ae608516bf9633d75ce73215618c1657,[location not specified in the original text],[मूल पाठ में स्थान निर्दिष्ट नहीं है],0,0,0,0,0,0
+20,ae608516bf9633d75ce73215618c1657,russian ministry of education,रूसी शिक्षा मंत्रालय,1,0,0,0,0,0
+20,ae608516bf9633d75ce73215618c1657,hse university,एच. एस. ई. विश्वविद्यालय,1,2,7,7,0,0
+21,05b7a513c40df321402145f1281662e5,india,भारत,1,1,1,1,0,0
+21,05b7a513c40df321402145f1281662e5,google,गूगल करें,2,1,2,1,0,0
+21,05b7a513c40df321402145f1281662e5,singapore,सिंगापुर,1,1,1,1,0,0
+21,05b7a513c40df321402145f1281662e5,american,अमेरिकी,1,1,0,0,0,0
+21,05b7a513c40df321402145f1281662e5,google pay,गूगल पे,1,1,1,1,0,0
+22,1a29cb4ad9824438749ab16db76c6197,partners in mission food bank,मिशन फूड बैंक में भागीदार,1,1,1,1,0,0
+22,1a29cb4ad9824438749ab16db76c6197,cfb kingston,सी. एफ. बी. किंग्सटन,1,1,2,2,0,0
+22,1a29cb4ad9824438749ab16db76c6197,mcpl king,एम. सी. पी. एल. राजा,1,1,1,1,0,0
+23,e03d2ae65b17bd58db6340ec3fb5c60a,tel-aviv,टेल-अवीव,1,1,0,0,0,0
+24,c75ce67f992599ff3718c88e1bfbaf87,sunwoda energy,सनवोडा ऊर्जा,1,1,1,1,0,0
+24,c75ce67f992599ff3718c88e1bfbaf87,byd,बी. आई. डी.,1,1,1,1,0,0
+24,c75ce67f992599ff3718c88e1bfbaf87,catl,कैटल,1,1,1,1,0,0
+24,c75ce67f992599ff3718c88e1bfbaf87,envision,कल्पना करें,1,1,1,1,0,0
+24,c75ce67f992599ff3718c88e1bfbaf87,chn energy,सी. एन. एन. ऊर्जा,1,1,1,1,0,0
+24,c75ce67f992599ff3718c88e1bfbaf87,gotion high-tech,गोशन हाई-टेक,1,1,1,1,0,0
+25,5a150f446e1c7706852fc7a7f80de973,excel systems,एक्सेल सिस्टम,1,1,2,1,0,0
+25,5a150f446e1c7706852fc7a7f80de973,caroline regis,कैरोलिन रेजिस,1,1,9,9,0,0
+26,56a1eaedfa056404da75599171ccf440,m.kis,m.kis,1,1,2,2,0,0
+27,0cb3456b7ccaea260596b381eb8754b0,prof. martin margala,प्रो. मार्टिन मार्गला,1,1,1,1,0,0
+28,224def8fe69fdf664ca21eb1dd702376,cory,कोरी,1,1,1,1,0,0
+28,224def8fe69fdf664ca21eb1dd702376,<presidio_anonymized_person>,<प्रेसीडियो _ अनामित _ व्यक्ति>,1,1,0,0,0,0
+28,224def8fe69fdf664ca21eb1dd702376,kuebler,क्यूबलर,1,1,1,1,0,0
+29,a5927644ed133a9bda71b278c78ab7ee,<presidio_anonymized_person>,<प्रेसीडियो _ अनामित _ व्यक्ति>,1,1,1,1,0,0
+29,a5927644ed133a9bda71b278c78ab7ee,ahmad,अहमद,1,1,1,1,0,0
+30,1ffd90dc4a79664a5d98b034f9c1cf73,saudi airline,सऊदी एयरलाइंस,1,1,0,1,0,0
+31,77ce74e44f188bf7b3e46b639960a79b,"the university of nebraska, omaha (usa)","नेब्रास्का विश्वविद्यालय, ओमाहा (अमेरिका)",1,1,0,0,0,0
+31,77ce74e44f188bf7b3e46b639960a79b,"the university of hagen, germany","हेगन विश्वविद्यालय, जर्मनी",1,1,0,0,0,0
+31,77ce74e44f188bf7b3e46b639960a79b,the university of technology malaysia,मलेशिया का प्रौद्योगिकी विश्वविद्यालय,1,1,0,0,0,0
+32,674eef8941449d9883a84265baf44560,"primewealth capital limited, lagos state, nigeria","प्राइमवैल्थ कैपिटल लिमिटेड, लागोस राज्य, नाइजीरिया",1,1,2,2,0,0
+32,674eef8941449d9883a84265baf44560,aderemi biodun funmilola,एडेरेमी बायोडन फनमिलोला,1,1,0,0,0,0
+32,674eef8941449d9883a84265baf44560,"bevpak nigeria limited, ibadan, oyo state","बेवपाक नाइजीरिया लिमिटेड, आबादान, ओयो राज्य",0,0,1,0,0,0
+32,674eef8941449d9883a84265baf44560,"solid rock healthcare services, md","सॉलिड रॉक हेल्थकेयर सर्विसेज, एम. डी.",1,1,2,1,0,0
+32,674eef8941449d9883a84265baf44560,"solid rock health care services, md","सॉलिड रॉक हेल्थ केयर सर्विसेज, एम. डी.",1,1,1,0,0,0
+32,674eef8941449d9883a84265baf44560,"synergy tax and financial services, md","सिनर्जी टैक्स एंड फाइनेंशियल सर्विसेज, एम. डी.",0,1,1,1,0,0
+33,a3b6598b5d080205217cb1d265d67347,gelato.com,gelato.com,1,1,0,0,0,0
+34,4ba51ed7bcea24aed860f1e2118cccdb,lumen's,लुमेन का,1,1,0,0,0,0
+34,4ba51ed7bcea24aed860f1e2118cccdb,"news.lumen.com, linkedin: /lumentechnologies, twitter: @lumentechco, facebook: /lumentechnologies, instagram: @lumentechnologies and youtube: /lumentechnologies.","news.lumen.com, लिंक्डइनः/लुमेनटेक्नोलॉजीज, ट्विटरः @lumentechco, फेसबुकः/लुमेनटेक्नोलॉजीज, इंस्टाग्रामः @lumentechnologies और यूट्यूबः/लुमेनटेक्नोलॉजीज।",1,2,0,0,0,0
+34,4ba51ed7bcea24aed860f1e2118cccdb,lumen,लुमेन,4,9,0,0,0,0
+35,341df3a3e524b79f3bbbe36424cfc986,heforshe impact champion,हेफ़ोर्शे प्रभाव चैंपियन,1,1,10,8,0,0
+36,9bd416024e78e177687adedb1754ed92,baseballcloud,बेसबॉल क्लाउड,2,2,2,2,0,0
+36,9bd416024e78e177687adedb1754ed92,lincoln,लिंकन,1,1,1,1,0,0
+36,9bd416024e78e177687adedb1754ed92,lake mary,मैरी झील,1,1,1,1,0,0
+36,9bd416024e78e177687adedb1754ed92,bogotá,बेगोटा,2,2,1,1,0,0
+36,9bd416024e78e177687adedb1754ed92,take2,2 लें,1,1,1,1,0,0
+36,9bd416024e78e177687adedb1754ed92,foundever,कभी पाया गया,2,2,1,1,0,0
+36,9bd416024e78e177687adedb1754ed92,crete,क्रेट,5,5,5,5,0,0
+36,9bd416024e78e177687adedb1754ed92,hudl,हुडल,2,2,2,2,0,0
+36,9bd416024e78e177687adedb1754ed92,felipe lozano,फेलिप लोजानो,1,1,1,1,0,0
+36,9bd416024e78e177687adedb1754ed92,vienna,वियना,1,1,1,1,0,0
+36,9bd416024e78e177687adedb1754ed92,doane,डोने,2,2,2,2,0,0
+37,e537e9c1e3f97fbdc63118f0a7e41434,hse,एच. एस. ई.,1,1,2,2,0,0
+37,e537e9c1e3f97fbdc63118f0a7e41434,russian,रूसी,1,1,2,2,0,0
+37,e537e9c1e3f97fbdc63118f0a7e41434,moscow,मास्को,2,2,3,2,0,0
+37,e537e9c1e3f97fbdc63118f0a7e41434,pakistan,पाकिस्तान,1,1,2,2,0,0
+38,d92917554b28e84a15c844f6045640af,Punjab Provincial Cooperative Bank Limited,पंजाब प्रांतीय सहकारी बैंक लिमिटेड,1,1,4,4,0,0
+39,d7c78ae6cd943106e25cbef80d30f800,wolfram research,वुल्फ़राम अनुसंधान,1,1,8,8,0,0
+40,385cc3ae0327ad8b631547bc7c11d53e,xy,xy,0,0,0,0,0,0
+41,0c44cd2915948c63ca90e83b820ac972,aia de bordeaux,बोर्डो के माध्यम से,4,3,0,0,0,0
+41,0c44cd2915948c63ca90e83b820ac972,bordeaux,बोर्डो,6,5,1,1,0,0
+41,0c44cd2915948c63ca90e83b820ac972,aia bordeaux,आया बोर्डो,1,1,1,1,0,0
+42,29a4d368d2b74b0a013ca7f8ead07d8f,dubai,दुबई,1,1,1,1,0,0
+42,29a4d368d2b74b0a013ca7f8ead07d8f,safran aerosystems services,साफरान एयरोसिस्टम सेवाएँ,1,1,3,3,0,0
+42,29a4d368d2b74b0a013ca7f8ead07d8f,safran aerosystems,साफरान एयरोसिस्टम,2,2,3,3,0,0
+43,ad7f8747c1f8922ce7974de08a8a66ec,stan store,स्टैन की दुकान,1,1,1,1,0,0
+44,402ae356f904bcf51864c239d9293a74,sparc,स्पार्क,1,1,2,2,0,0
+45,41c0153b53d7c7ac323d4ed23d18b361,us,हम पर,1,1,1,1,0,0
+46,aad2d896e47ce3d7cafa0368bdcfa5e1,madinah,मदीना,1,1,1,1,0,0
+46,aad2d896e47ce3d7cafa0368bdcfa5e1,shifa taiba hosp,शीफा ताइबा अस्पताल,1,1,0,0,0,0
+46,aad2d896e47ce3d7cafa0368bdcfa5e1,jazan,जाज़ान,2,2,1,1,0,0
+46,aad2d896e47ce3d7cafa0368bdcfa5e1,radspeed pro auto,रेडस्पीड प्रो ऑटो,1,1,1,1,0,0
+46,aad2d896e47ce3d7cafa0368bdcfa5e1,jeddah,जेद्दाह,1,1,1,1,0,0
+46,aad2d896e47ce3d7cafa0368bdcfa5e1,jazan specialized hosp,जाज़ान विशेष अस्पताल,1,1,0,1,0,0
+46,aad2d896e47ce3d7cafa0368bdcfa5e1,movenpick hotel,मूवेनपिक होटल,1,1,0,0,0,0
+47,83493f042c2d11ef96b5c6540108ce4a,london,लंदन,1,1,0,0,0,0
+47,83493f042c2d11ef96b5c6540108ce4a,levy-cohen,लेवी-कोहेन,1,1,0,0,0,0
+48,83493f042c2d11ef96b5c6540108ce4a,christian dienst,ईसाई धर्म,1,1,0,0,0,0
+48,83493f042c2d11ef96b5c6540108ce4a,wieskirche,विस्किर्चे,1,1,0,0,0,0
+48,83493f042c2d11ef96b5c6540108ce4a,steingaden,स्टिंगडेन,1,1,1,1,0,0
+48,83493f042c2d11ef96b5c6540108ce4a,daniel westling,डेनियल वेस्टलिंग,1,1,0,0,0,0
+48,83493f042c2d11ef96b5c6540108ce4a,sotheby’s geneva,सोथबीज जेनेवा,1,1,0,0,0,0
+48,83493f042c2d11ef96b5c6540108ce4a,germany,जर्मनी,2,2,1,1,0,0
+49,70d826912f2b9c5be330c16b03382851,may,हो सकता है,1,1,1,1,0,0
+50,ebc550c4c79c88734bc85ea5df7edb9e,zinnira,जिन्निरा,2,2,1,1,0,0
+50,ebc550c4c79c88734bc85ea5df7edb9e,shannon,शैनन,1,1,1,1,0,0
+51,0732ff2ddbb7802fde88ff46ad951cd9,allscripts,सभी लिपियाँ,1,1,0,0,0,0
+51,0732ff2ddbb7802fde88ff46ad951cd9,epic systems,महाकाव्य प्रणालियाँ,1,1,0,0,0,0
+51,0732ff2ddbb7802fde88ff46ad951cd9,nextgen healthcare,अगली पीढ़ी की स्वास्थ्य सेवा,1,1,0,0,0,0
+51,0732ff2ddbb7802fde88ff46ad951cd9,eclinicalworks,इक्लिनिकल वर्क्स,1,1,0,0,0,0
+51,0732ff2ddbb7802fde88ff46ad951cd9,cerner corporation,कार्नर निगम,1,1,0,0,0,0
+51,0732ff2ddbb7802fde88ff46ad951cd9,meditech,मेडिटेक,1,1,0,0,0,0
+51,0732ff2ddbb7802fde88ff46ad951cd9,athenahealth,एथेनाहेल्थ,1,1,0,0,0,0
+51,0732ff2ddbb7802fde88ff46ad951cd9,mckesson corporation,मैकेसन निगम,1,1,0,0,0,0
+51,0732ff2ddbb7802fde88ff46ad951cd9,ge healthcare,जी. ई. स्वास्थ्य सेवा,1,1,0,0,0,0
+52,36bd73bb15a133dd48e8b75dac451d33,tanish kanga,तनिश कंगा,2,4,0,0,0,0
+52,36bd73bb15a133dd48e8b75dac451d33,miles jaworski,मीलों जावोर्स्की,1,1,0,0,0,0
+52,36bd73bb15a133dd48e8b75dac451d33,isaac ramos,इसाक रामोस,2,2,0,0,0,0
+53,ee5b318c6dae503f6cdc0752f8baf5f6,murray countertops,मुर्रे काउंटरटॉप्स,1,1,0,0,0,0
+53,ee5b318c6dae503f6cdc0752f8baf5f6,murray,मुर्रे,2,2,0,0,0,0
+54,0ea16ccf2d9a413afe235fbf5ed9cc20,apostar,धर्मप्रचारक,1,1,1,1,0,0
+54,0ea16ccf2d9a413afe235fbf5ed9cc20,ms.yoyo,ms.yoyo,1,1,0,0,0,0
+55,4ca94b957992dc2dbf553f37bd9bf95d,comac c919,कोमाक सी919,1,2,1,2,0,0
+55,4ca94b957992dc2dbf553f37bd9bf95d,brno comac,ब्रनो कोमाक,1,0,1,0,0,0
+56,4ca94b957992dc2dbf553f37bd9bf95d,brno flight systems,ब्रनो उड़ान प्रणाली,1,1,1,1,0,0
+56,4ca94b957992dc2dbf553f37bd9bf95d,juraj holaza,जुराज होलाज़ा,1,1,1,1,0,0
+57,52545c4a1da909ad390305ae78d4ac3e,ashghal,अशघल,2,2,3,3,0,0
+57,52545c4a1da909ad390305ae78d4ac3e,unigaz,यूनीगाज़,1,1,1,1,0,0
+57,52545c4a1da909ad390305ae78d4ac3e,aeb,आब।,1,1,1,1,0,0
+57,52545c4a1da909ad390305ae78d4ac3e,bgc,बी. जी. सी.,1,1,1,1,0,0
+58,cc1e59c0c9150a9025d7c61f5a372309,procter & gamble,प्रॉक्टर और जुआ,1,1,1,1,0,0
+59,14ec7bfd06fac286b46190ac625e1f56,wadzpa,वाड्ज़पा,0,0,0,0,0,0
+60,784e0be85cdfb8f95407e49d16161c31,mih,मि.,1,1,1,1,0,0
+61,31c934b992602a57ca80f0bcf3aacb34,Tehran,तेहरान,1,1,8,8,0,0
+62,146c49ce003e261d74b9a56a95211832,sary direct,सैरी डायरेक्ट,3,3,2,2,0,0
+63,737d066dc5bec605886e3d8640dae6ae,national bank,राष्ट्रीय बैंक,1,1,1,1,0,0
+63,737d066dc5bec605886e3d8640dae6ae,ghoti ltd.,घोटी लिमिटेड।,1,1,1,1,0,0
+63,737d066dc5bec605886e3d8640dae6ae,sword corp.,तलवार का शरीर।,2,2,1,1,0,0
+63,737d066dc5bec605886e3d8640dae6ae,crown point,मुकुट बिंदु,4,2,1,0,0,0
+63,737d066dc5bec605886e3d8640dae6ae,crown point corporation,क्राउन प्वाइंट निगम,2,1,1,1,0,0
+63,737d066dc5bec605886e3d8640dae6ae,epee inc.,ई. पी. आई. एन. सी.,1,1,1,1,0,0
+64,4d0f775007fcab85e2d2b10a138484c0,https://lmsweb.aast.edu/pluginfile.php/1025401/mod_resource/content/1/lecture%201.pdf,https://lmsweb.aast.edu/pluginfile.php/1025401/mod_resource/content/1/lecture%201.pdf,1,1,0,0,0,0
+64,4d0f775007fcab85e2d2b10a138484c0,https://lmsweb.aast.edu/pluginfile.php/902460/mod_resource/content/1/lecture%205.pdf,https://lmsweb.aast.edu/pluginfile.php/902460/mod_resource/content/1/lecture%205.pdf,1,1,0,0,0,0
+64,4d0f775007fcab85e2d2b10a138484c0,https://lmsweb.aast.edu/pluginfile.php/915031/mod_resource/content/1/lecture%208.pdf,https://lmsweb.aast.edu/pluginfile.php/915031/mod_resource/content/1/lecture%208.pdf,1,1,0,0,0,0
+64,4d0f775007fcab85e2d2b10a138484c0,https://lmsweb.aast.edu/pluginfile.php/1025402/mod_resource/content/1/lecture%202.pdf,https://lmsweb.aast.edu/pluginfile.php/1025402/mod_resource/content/1/lecture%202.pdf,1,1,0,0,0,0
+64,4d0f775007fcab85e2d2b10a138484c0,https://lmsweb.aast.edu/pluginfile.php/894553/mod_resource/content/1/lecture%204.pdf,https://lmsweb.aast.edu/pluginfile.php/894553/mod_resource/content/1/lecture%204.pdf,1,1,0,0,0,0
+64,4d0f775007fcab85e2d2b10a138484c0,orange egypt,नारंगी मिस्र,1,1,8,8,0,0
+64,4d0f775007fcab85e2d2b10a138484c0,https://lmsweb.aast.edu/pluginfile.php/915029/mod_resource/content/1/lecture%206.pdf,https://lmsweb.aast.edu/pluginfile.php/915029/mod_resource/content/1/lecture%206.pdf,1,1,0,0,0,0
+64,4d0f775007fcab85e2d2b10a138484c0,https://lmsweb.aast.edu/pluginfile.php/894552/mod_resource/content/1/lecture%203.pdf,https://lmsweb.aast.edu/pluginfile.php/894552/mod_resource/content/1/lecture%203.pdf,1,1,0,0,0,0
+64,4d0f775007fcab85e2d2b10a138484c0,https://lmsweb.aast.edu/pluginfile.php/915030/mod_resource/content/1/lecture%207.pdf,https://lmsweb.aast.edu/pluginfile.php/915030/mod_resource/content/1/lecture%207.pdf,1,1,0,0,0,0
+65,cc3210e1155394098ce8a39637411dda,600 9355,600 9355,1,1,0,0,0,0
+66,03f30d2be6c563cc3c4cafb718851144,bombay super hybrid seeds ltd,बॉम्बे सुपर हाइब्रिड सीड्स लिमिटेड,1,1,1,1,0,0
+67,cedd56d0ad770daf0259a0665ace29e4,Christinia,क्रिस्टिनिया,0,0,0,0,0,0
+67,cedd56d0ad770daf0259a0665ace29e4,Jacket Back and Full Jacket Back,जैकेट बैक और फुल जैकेट बैक,0,0,1,1,0,0
+68,2c308af8a191f859870b82c64be2036a,"tyson foods, sanderson farms","टायसन खाद्य पदार्थ, सैंडरसन फार्म",0,0,0,0,0,0
+68,2c308af8a191f859870b82c64be2036a,sanderson farms,सैंडरसन फार्म,8,8,0,0,0,0
+68,2c308af8a191f859870b82c64be2036a,sanderson farms,सैंडरसन फार्म,8,8,0,0,0,0
+68,2c308af8a191f859870b82c64be2036a,sanderson farms,सैंडरसन फार्म,8,8,0,0,0,0
+68,2c308af8a191f859870b82c64be2036a,"perdue farms, sanderson farms","देय फार्म, सैंडरसन फार्म",0,0,0,0,0,0
+68,2c308af8a191f859870b82c64be2036a,sanderson farms,सैंडरसन फार्म,8,8,0,0,0,0
+68,2c308af8a191f859870b82c64be2036a,sanderson farms,सैंडरसन फार्म,8,8,0,0,0,0
+68,2c308af8a191f859870b82c64be2036a,sanderson farms,सैंडरसन फार्म,8,8,0,0,0,0
+69,905e99edb957a2d05bae6d3277cff11e,name number and street name town or city county postcode,नाम संख्या और सड़क का नाम शहर या शहर काउंटी पोस्टकोड,1,1,1,1,0,0
+70,cd0544f1bf51a4d7f58f7e4f27a7b211,accenture,उच्चारण,1,1,7,7,0,0
+71,22d3fb9e4e3b43d81a3e7159bedc9411,wesley gray,वेस्ली ग्रे,1,1,1,1,0,0
+71,22d3fb9e4e3b43d81a3e7159bedc9411,ken french,केन फ़्रेंच,2,2,0,0,0,0
+71,22d3fb9e4e3b43d81a3e7159bedc9411,jack vogel,जैक वोगेल,1,1,2,2,0,0
+71,22d3fb9e4e3b43d81a3e7159bedc9411,jack,जैक,9,10,2,2,0,0
+71,22d3fb9e4e3b43d81a3e7159bedc9411,apple,सेब,3,3,0,0,0,0
+72,efae017b69a5af970d07f1fe5f9d1df2,sam,सैम,1,0,1,1,0,0
+73,6d1380addfb5a10f59c23b10f97d4b32,aida,ऐडा,4,4,8,8,0,0
+73,6d1380addfb5a10f59c23b10f97d4b32,abir aly,अबीर अली,1,1,1,1,0,0
+74,078934faa0affed2b32913e56142eb77,china,चीन,2,2,2,2,0,0
+75,e2dc235035e7f024bfc8eadcf08280a1,syri,सिरी,0,0,0,0,0,0
+76,c7f95cc69041d092bd6d6fa1468a49f1,ovhcloud,ओ. वी. एच. क्लाउड,2,2,1,1,0,0
+77,8fa5b3d6049d5a475fb15037ebd1fc77,mickael bauman,माइकल बाउमन,1,1,3,3,0,0
+77,8fa5b3d6049d5a475fb15037ebd1fc77,alexander mann solutions,अलेक्जेंडर मैन समाधान,1,1,5,5,0,0
+78,8fa5b3d6049d5a475fb15037ebd1fc77,France,फ्रांस,1,1,2,2,0,0
+79,a83e10e258d09b60073740af040b9819,reuben,रूबेन,1,1,1,1,0,0
+80,7d9ba7879e1188fb2a5f914747a444ce,et8k group,ई. टी. 8. के. समूह,1,1,0,0,0,0
+80,7d9ba7879e1188fb2a5f914747a444ce,enter8000 group,8000 समूह दर्ज करें,1,1,0,0,0,0
+80,7d9ba7879e1188fb2a5f914747a444ce,enter8000,8000 दर्ज करें,2,1,0,0,0,0
+81,89b6b343fa8005e31ce4abc3576e3f8b,finelook store,फाइनलुक स्टोर,1,1,1,1,0,0
+82,ddfb8c6dd75e2ed6d6dcf127722bf770,changting,बदला जा रहा है,1,1,1,1,0,0
+83,aeda847490bea41f6654b91cdf45048d,biden,बाइडन,2,2,0,0,0,0
+83,aeda847490bea41f6654b91cdf45048d,biden,बाइडन,2,2,0,0,0,0
+84,6fa7f245a3894f982e2df08bdda095f4,lijun,लिजुन,1,1,0,0,0,0
+84,6fa7f245a3894f982e2df08bdda095f4,bec,बी. ई. सी.,1,1,0,0,0,0
+84,6fa7f245a3894f982e2df08bdda095f4,monika,मोनिका,1,1,0,0,0,0
+85,91cb930d07263b9d85f035773ec18b45,irvine,इरविन,4,4,2,2,0,0
+85,91cb930d07263b9d85f035773ec18b45,orange county,ऑरेंज काउंटी,2,2,4,4,0,0
+85,91cb930d07263b9d85f035773ec18b45,laguna niguel,लैगुना निगुएल,1,1,2,2,0,0
+86,e0e3a82c28d444d36f641873c7338306,Engr.,एन. जी. आर.,1,1,1,1,0,0
+87,e0e3a82c28d444d36f641873c7338306,marafiq,माराफिक,1,1,2,2,0,0
+87,e0e3a82c28d444d36f641873c7338306,tohama 0715,तोहामा 0715,1,1,1,1,0,0
+87,e0e3a82c28d444d36f641873c7338306,abdulmazid,अब्दुलमाज़ीद,1,1,1,1,0,0
+87,e0e3a82c28d444d36f641873c7338306,radwa 08,रादवा 08,1,1,1,1,0,0
+88,05b7a513c40df321402145f1281662e5,peking university,पेकिंग विश्वविद्यालय,1,1,1,1,0,0
+88,05b7a513c40df321402145f1281662e5,sensetime,संवेदी काल,2,2,2,2,0,0
+88,05b7a513c40df321402145f1281662e5,trine university,ट्राइन विश्वविद्यालय,4,4,3,3,0,0
+88,05b7a513c40df321402145f1281662e5,google,गूगल करें,2,2,2,2,0,0
+89,05b7a513c40df321402145f1281662e5,india,भारत,1,1,1,1,0,0
+89,05b7a513c40df321402145f1281662e5,american,अमेरिकी,1,1,0,0,0,0
+89,05b7a513c40df321402145f1281662e5,google pay team,गूगल पे टीम,1,1,1,1,0,0
+89,05b7a513c40df321402145f1281662e5,singapore,सिंगापुर,1,1,1,1,0,0
+89,05b7a513c40df321402145f1281662e5,google,गूगल करें,2,1,2,1,0,0
+90,16fc5bed0546838193e58ea5a436e0ee,elinext,एलिनेक्स्ट,2,0,3,3,0,0
+91,c63c9d755f12c76adea9a3f0e2d37b8e,msitu africa,एम. एस. आई. टी. यू. अफ्रीका,2,2,12,12,0,0
+92,6a3d3f4f0020a35d44909929fa5f644e,carlton hotel,कार्लटन होटल,1,1,0,0,0,0
+92,6a3d3f4f0020a35d44909929fa5f644e,<presidio_anonymized_person>,<प्रेसीडियो _ अनामित _ व्यक्ति>,1,1,0,0,0,0
+93,46c62011969e6cb13b007fe805d7632a,centric brands,केंद्रित ब्रांड,2,2,1,1,0,0
+94,40d355169caede5db6a9642278720c97,caviish,कैविश,8,9,5,5,6,6
+94,40d355169caede5db6a9642278720c97,caviishofficial,कैविशऑफ़िशियल,2,2,0,0,0,0
+94,40d355169caede5db6a9642278720c97,"cairo, egypt","कैरो, मिस्र",1,1,0,0,0,0
+94,40d355169caede5db6a9642278720c97,www.caviish.com/en,www.caviish.com/en,1,1,0,0,0,0
+94,40d355169caede5db6a9642278720c97,egypt,मिस्र,4,4,0,0,0,0
+94,40d355169caede5db6a9642278720c97,"london, uk","लंदन, ब्रिटेन",1,1,0,0,0,0
+94,40d355169caede5db6a9642278720c97,"egypt, the gulf region, turky, north africa, europe, bollywood, hollywood","मिस्र, खाड़ी क्षेत्र, तुर्की, उत्तरी अफ्रीका, यूरोप, बॉलीवुड, हॉलीवुड",0,0,0,0,0,0
+95,40d355169caede5db6a9642278720c97,momi,ममी।,0,0,0,0,0,0
+96,19bdb81177fafd7cb70d2f2c62d4de6f,msitu africa,एम. एस. आई. टी. यू. अफ्रीका,1,1,7,7,0,0
+96,19bdb81177fafd7cb70d2f2c62d4de6f,africa,अफ्रीका,2,2,9,9,0,0
+96,19bdb81177fafd7cb70d2f2c62d4de6f,kenya,केन्या,1,1,2,2,0,0
+97,c75ce67f992599ff3718c88e1bfbaf87,gotion high-tech,गोशन हाई-टेक,1,1,1,1,0,0
+97,c75ce67f992599ff3718c88e1bfbaf87,byd,बी. आई. डी.,1,1,1,1,0,0
+97,c75ce67f992599ff3718c88e1bfbaf87,chn energy,सी. एन. एन. ऊर्जा,1,1,1,1,0,0
+97,c75ce67f992599ff3718c88e1bfbaf87,catl,कैटल,1,1,1,1,0,0
+97,c75ce67f992599ff3718c88e1bfbaf87,sunwoda energy,सनवोडा ऊर्जा,1,1,1,1,0,0
+97,c75ce67f992599ff3718c88e1bfbaf87,envision,कल्पना करें,1,1,1,1,0,0
+98,76e03cbcc8488c07e3d1233d111358cb,toboggan,टोबोगगन,3,1,3,3,0,0
+98,76e03cbcc8488c07e3d1233d111358cb,"richmond street in london, ontario","लंदन, ओंटारियो में रिचमंड स्ट्रीट",1,0,0,0,0,0
+98,76e03cbcc8488c07e3d1233d111358cb,toboggan brewing company,टोबोगगन शराब बनाने वाली कंपनी,2,0,3,3,0,0
+99,f5dfe1b5a19c10b406f99bbde0455162,markham,मार्कहम,1,1,3,3,0,0
+100,f5dfe1b5a19c10b406f99bbde0455162,markham,मार्कहम,1,1,4,4,0,0
+101,10a359645adf923c0414d7da9f24f1b6,https://business.inquirer.net/404972/japans-wholesale-inflation-eases-goods-close-to-consumers-continue-to-rise,https://business.inquirer.net/404972/japans-wholesale-inflation-eases-goods-close-to-consumers-continue-to-rise,1,1,0,0,0,0
+102,eaf24c712ce38a1d511bf280b32ef5df,https://lnkd.in/ecsupber,https://lnkd.in/ecsupber,0,0,0,0,0,0
+103,9171e302fbcc84aa8044bd1f12bfc244,accel,एक्सेल,1,1,0,0,0,0
+103,9171e302fbcc84aa8044bd1f12bfc244,kleiner,क्लेनर,1,1,2,2,0,0
+103,9171e302fbcc84aa8044bd1f12bfc244,uunet,यू. एन. ई. टी.,1,1,0,0,0,0
+103,9171e302fbcc84aa8044bd1f12bfc244,netscape,नेटस्केप,1,1,2,2,0,0
+104,4b6e0c20eeb51897607992ba5f8b3051,frank,साफ़-साफ़,1,1,1,1,0,0
+104,4b6e0c20eeb51897607992ba5f8b3051,amsterdam,एम्स्टर्डम,1,1,1,1,0,0
+104,4b6e0c20eeb51897607992ba5f8b3051,vincent van lith,विनसेंट वैन लिथ,1,1,1,1,0,0
+105,80081e34128b6a34514a9379de77616d,liam's,लियाम का,0,0,0,0,0,0
+105,80081e34128b6a34514a9379de77616d,liam,लियाम,2,2,3,3,0,0
+106,5a150f446e1c7706852fc7a7f80de973,excel systems,एक्सेल सिस्टम,1,1,2,1,0,0
+106,5a150f446e1c7706852fc7a7f80de973,caroline regis,कैरोलिन रेजिस,1,1,9,9,0,0
+107,3ce284e6756596056340e1e67ee1d1f9,copenhagen,कोपनहेगन,1,1,0,0,0,0
+108,7ca0c49312e280723c5ac6d95fef72dc,arnulfo b. aurellano,आर्नल्फो बी. ऑरेलानो,1,1,1,1,0,0
+108,7ca0c49312e280723c5ac6d95fef72dc,ramon tiaoqui,रामोन टियाओक्वी,1,1,1,1,0,0
+108,7ca0c49312e280723c5ac6d95fef72dc,banco filipino,बैंको फिलिपिनो,2,2,3,3,0,0
+108,7ca0c49312e280723c5ac6d95fef72dc,carlota p. valenzuela,कार्लोटा पी. वैलेंज़ुएला,1,1,1,1,0,0
+108,7ca0c49312e280723c5ac6d95fef72dc,"jose b. fernandez, jr.","जोस बी. फर्नांडीज, जूनियर।",1,1,1,1,0,0
+109,8e2399cacdee0a3972244b129a5ad050,breakthru now,ब्रेकथ्रू अब,2,2,0,0,0,0
+109,8e2399cacdee0a3972244b129a5ad050,breakthru,ब्रेकथ्रू,6,6,0,0,0,0
+109,8e2399cacdee0a3972244b129a5ad050,breakthru beverage group,ब्रेकथ्रू पेय समूह,1,1,0,0,0,0
+110,f9e17ab0cb89c1a42416af32d2d39d42,malvern,मालवर्न,1,0,0,0,0,0
+110,f9e17ab0cb89c1a42416af32d2d39d42,abhi bhalla,अभी भल्ला,1,1,0,0,0,0
+110,f9e17ab0cb89c1a42416af32d2d39d42,geoff kenneck,जिओफ केनेक,1,1,0,0,0,0
+111,f9e17ab0cb89c1a42416af32d2d39d42,vanguard,अग्रदूत,2,2,2,2,0,0
+112,f9e17ab0cb89c1a42416af32d2d39d42,victoria decurrio,विक्टोरिया डिकुरियो,1,1,1,1,0,0
+112,f9e17ab0cb89c1a42416af32d2d39d42,hanice demucci,हैनिस डेमुकी,1,1,1,1,0,0
+112,f9e17ab0cb89c1a42416af32d2d39d42,sara devereau,सारा डेवेरो,1,1,1,1,0,0
+112,f9e17ab0cb89c1a42416af32d2d39d42,geoff kennik,जिओफ केनिक,1,1,0,0,0,0
+112,f9e17ab0cb89c1a42416af32d2d39d42,abhi bhalla,अभी भल्ला,1,1,1,1,0,0
+113,f9e17ab0cb89c1a42416af32d2d39d42,daniel hadgu,डेनियल हादगू,1,1,1,1,0,0
+113,f9e17ab0cb89c1a42416af32d2d39d42,kevin whit,केविन व्हाइट,1,1,1,1,0,0
+113,f9e17ab0cb89c1a42416af32d2d39d42,maya perkins,माया पर्किन्स,1,1,1,1,0,0
+113,f9e17ab0cb89c1a42416af32d2d39d42,"maya perkins, alec dinwiddie","माया पर्किन्स, एलेक डिनविडी",1,1,1,1,0,0
+114,66f892eabe1f4cf9ed0984cf9c1b6e6c,blacksunplc.com,blacksunplc.com,3,3,3,3,0,0
+114,66f892eabe1f4cf9ed0984cf9c1b6e6c,blacksunplc.co,blacksunplc.co,0,3,0,3,0,0
+114,66f892eabe1f4cf9ed0984cf9c1b6e6c,blacksun-global.com,blacksun-global.com,2,2,2,2,0,0
+115,66f892eabe1f4cf9ed0984cf9c1b6e6c,elenora,इलेनोरा,1,2,2,2,0,0
+115,66f892eabe1f4cf9ed0984cf9c1b6e6c,eleanora,इलेनोरा,1,2,0,2,0,0
+115,66f892eabe1f4cf9ed0984cf9c1b6e6c,sandy,रेतीला।,1,1,1,1,0,0
+116,0ad513221a51e7c9cf1e9c7c8a17f5fb,mishdad,मिश्काद,1,1,4,4,0,0
+117,2faa199e1a565002f5fc7a02b0b9b214,insidesfocus,इनसाइडफोकस,1,1,5,5,0,0
+118,2260571684a9b44f86c233e55412c63b,shafaq hussain,शफाक हुसैन,1,1,1,1,0,0
+119,2260571684a9b44f86c233e55412c63b,sana safinaz,सना सफिनाज़,1,1,1,1,0,0
+120,60d9d0a2d77e8cc94e1de2afcb6604f9,india,भारत,1,1,1,1,0,0
+121,c1dca35d56b793ccd4b2e293e4841cbe,india,भारत,1,1,1,1,0,0
+121,c1dca35d56b793ccd4b2e293e4841cbe,staffin softwares victoria,स्टाफिन सॉफ्टवेयर विक्टोरिया,2,2,2,2,0,0
+121,c1dca35d56b793ccd4b2e293e4841cbe,staffin softwares victoria,स्टाफिन सॉफ्टवेयर विक्टोरिया,2,2,2,2,0,0
+121,c1dca35d56b793ccd4b2e293e4841cbe,victoria,विक्टोरिया,3,3,2,2,0,0
+121,c1dca35d56b793ccd4b2e293e4841cbe,staffin software,स्टाफिन सॉफ्टवेयर,1,3,0,2,0,0
+121,c1dca35d56b793ccd4b2e293e4841cbe,jay's freight,जय का माल ढुलाई,1,1,0,0,0,0
+121,c1dca35d56b793ccd4b2e293e4841cbe,australia,ऑस्ट्रेलिया,2,2,1,1,1,1
+121,c1dca35d56b793ccd4b2e293e4841cbe,forefront securities,अग्रणी प्रतिभूतियाँ,1,1,0,0,0,0
+121,c1dca35d56b793ccd4b2e293e4841cbe,life disability and nursing care,जीवन अक्षमता और नर्सिंग देखभाल,1,1,0,0,0,0
+121,c1dca35d56b793ccd4b2e293e4841cbe,jay's rentals,जय का किराया,1,1,0,0,0,0
+122,57b7a8b94f60ed2d04f9c159b3dd6989,<presidio_anonymized_email_address>,<प्रेसीडियो _ अनामित _ ईमेल _ पता>,3,3,3,3,0,0
+122,57b7a8b94f60ed2d04f9c159b3dd6989,tunisair express,ट्यूनिसेयर एक्सप्रेस,2,1,2,2,0,0
+122,57b7a8b94f60ed2d04f9c159b3dd6989,"« monsieur le directeur général de la société des lignes intérieures et internationales (tunisairexpress): immeuble magrebia tour a, 9 rue de l’artisanat- z.i la charguia ii -2035 tunis carthage »","""मॉन्सियर ले डायरेक्टर जनरल डे ला सोसाइटी डेस लिग्नेस इंटीरियर्स एंड इंटरनेशनलस (ट्यूनिसायरएक्सप्रेस): इम्मेबल मैग्रेबिया टूर ए, 9 रुए डी एल आर्टिसनेट-जेड ला चार्जिया II-2035 ट्यूनिस कार्थेज""",0,0,0,0,0,0
+122,57b7a8b94f60ed2d04f9c159b3dd6989,la société des lignes intérieures et internationales tunisair express,ट्यूनिसएयर एक्सप्रेस इंटरनेशनल एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस,1,1,0,0,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,pwc,पीडब्ल्यूसी,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,geven,गेवेन,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,frankfurt,फ्रैंकफर्ट,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,tt,टी. टी.,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,ed1755,एड1755,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,pw127m,पीडब्लू127एम,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,ts-lbd,टीएस-एलबीडी,1,0,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,mounir,मौनीर,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,campsystem,शिविर प्रणाली,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,te,ते.,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,safran,सफरान,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,std aero,एसटीडी एयरो,1,1,1,1,0,0
+123,57b7a8b94f60ed2d04f9c159b3dd6989,riadh shil,रियाध शील,2,2,2,2,0,0
+124,33b3a5c006be0eaf1cb48a09dc0cf000,السعودية,السعودية,1,1,0,0,0,0
+124,33b3a5c006be0eaf1cb48a09dc0cf000,مركز الإتصالات,مركز الإتصالات,1,1,0,0,0,0
+125,4bb4fd8b202ad4341f649f52463fc233,dell emc,डेल ई. एम. सी.,1,1,1,1,0,0
+125,4bb4fd8b202ad4341f649f52463fc233,<presidio_anonymized_person>,<प्रेसीडियो _ अनामित _ व्यक्ति>,1,1,0,0,0,0
+125,4bb4fd8b202ad4341f649f52463fc233,ecs,ई. सी. एस.,3,3,3,2,2,2
+125,4bb4fd8b202ad4341f649f52463fc233,mohamed maniieh,मोहम्मद मनीह,1,1,2,2,0,0
+126,c00193daa7320b5c69dc191bbeced7b6,"wuhan cntsun new energy co., ltd.","वूहान सी. एन. टी. सन. न्यू एनर्जी कं., लिमिटेड।",1,1,1,1,0,0
+127,ef5333f35e2fbbe8863893b0125f50ab,https://www.orascomdh.com/investor-relations/financial-info,https://www.orascomdh.com/investor-relations/financial-info,1,1,0,0,0,0
+128,547f02a058e6c427f4d86284b5b272d2,澳洲前100企业,澳洲前100企业,1,0,0,0,0,0
+129,5b89c19dbe32391f7ed83616d4467e5b,silvercord,सिल्वरकार्ड,4,4,3,3,0,0
+129,5b89c19dbe32391f7ed83616d4467e5b,yl,वाय. एल.,2,1,0,0,0,0
+129,5b89c19dbe32391f7ed83616d4467e5b,silvercord yl,सिल्वरकार्ड yl,1,1,0,0,0,0
+129,5b89c19dbe32391f7ed83616d4467e5b,yakiniku like,याकिनिकु की तरह,2,2,0,0,0,0
+130,2d6240b943ff1810d034c4a9528ec60f,zodvboz,ज़ोडवबोज़,2,2,9,9,0,0
+131,85d122f25e50ad24fd8e8800e5b53f53,south western railway,दक्षिण पश्चिम रेलवे,1,1,1,1,0,0
+132,3db5d00c16c8daad9ec6f9df3ae9a611,google,गूगल करें,1,1,9,9,0,0
+133,df9bc0120c5c314dab57526638d069fb,gettyimages,प्राप्तियाँ,1,0,0,0,0,0
+134,77b8f0fcd1b53ac15b69444a638190f7,jim,जिम,1,1,1,1,0,0
+134,77b8f0fcd1b53ac15b69444a638190f7,company a,कंपनी ए,1,1,0,0,0,0
+135,bf777ef4fd22adc47b66834d07c284d8,x,x,1,1,0,0,0,0
+136,21e4b141190a6b73b17ead619b76d062,shapiro realty,शापिरो रियल्टी,1,1,1,1,0,0
+136,21e4b141190a6b73b17ead619b76d062,john and patty driver,जॉन और पैटी ड्राइवर,2,2,1,1,0,0
+136,21e4b141190a6b73b17ead619b76d062,collier construction,कोलियर निर्माण,2,2,0,0,0,0
+136,21e4b141190a6b73b17ead619b76d062,kevin davenport,केविन डेवनपोर्ट,2,2,2,2,0,0
+136,21e4b141190a6b73b17ead619b76d062,"susquehanna equipment rentals, mission landscaping, collier construction","सुस्क्वेहन्ना उपकरण किराया, मिशन भूनिर्माण, कोलियर निर्माण",0,0,0,0,0,0
+136,21e4b141190a6b73b17ead619b76d062,mission landscaping,मिशन लैंडस्केपिंग,5,5,2,2,0,0
+136,21e4b141190a6b73b17ead619b76d062,modern office co.,आधुनिक कार्यालय कं.,1,1,1,1,0,0
+136,21e4b141190a6b73b17ead619b76d062,susquehanna equipment rentals,सस्क्वेहन्ना उपकरण किराया,2,2,1,1,0,0
+136,21e4b141190a6b73b17ead619b76d062,mcnamer construction company,मैकनमर निर्माण कंपनी,2,2,2,2,0,0
+136,21e4b141190a6b73b17ead619b76d062,universal utilities,सार्वभौमिक उपयोगिताएँ,1,1,1,1,0,0
+136,21e4b141190a6b73b17ead619b76d062,mcnamer,मैकनमर,3,3,3,3,0,0
+136,21e4b141190a6b73b17ead619b76d062,"earth movers, inc.","अर्थ मूवर्स, इंक।",2,2,2,2,0,0
+137,67a05f3dcae8fcef120af17fe582a0d4,australian and new zealand college of anaesthetists,ऑस्ट्रेलियाई और न्यूजीलैंड कॉलेज ऑफ एनेस्थेटिस्ट्स,1,1,1,1,0,0
+138,fe95846a80a89edbc3d324b7974318f0,grant,अनुदान,2,2,0,0,0,0
+138,fe95846a80a89edbc3d324b7974318f0,anika grant,अनिका अनुदान,1,1,0,0,0,0
+138,fe95846a80a89edbc3d324b7974318f0,ubisoft,यूबीसॉफ्ट,2,2,0,0,0,0
+139,2ea7363911f8b712c708ca285ee316fc,fort worth,किले का मूल्य,1,1,1,1,0,0
+140,2ea7363911f8b712c708ca285ee316fc,little rock,छोटी चट्टान,1,0,5,5,0,0
+141,2ea7363911f8b712c708ca285ee316fc,memphis tn,मेम्फिस टीएन,1,1,0,0,0,0
+142,f61168dd26274f1d48de9501a896655c,snowflake,बर्फ का टुकड़ा,1,1,1,1,0,0
+143,64a6380d9eca0ab74a3631f76ee07780,jj martinez,जे. जे. मार्टिनेज,1,1,1,1,0,0
+143,64a6380d9eca0ab74a3631f76ee07780,key to the world,संसार की कुंजी,1,1,1,1,0,0
+144,eb482f4c1de3ca342b4333be8dd33516,florida,फ्लोरिडा,1,1,1,1,0,0
+144,eb482f4c1de3ca342b4333be8dd33516,wendy’s,वेंडी का,1,1,0,0,0,0
+145,8926e813ffac83b227079fdf36eab57f,soskill,सोस्किल,1,1,0,0,0,0
+146,7df766641603e2091d51c7006054302a,facebook,फेसबुक,1,1,2,2,0,0
+147,c63cb53e7e4f146b80580196c3493d6f,<PRESIDIO_ANONYMIZED_PERSON>,<प्रेसीडियो _ अनामित _ व्यक्ति>,1,1,0,0,0,0
+148,4d552af3b36ac3166caa26a55b77dbc9,demone johnson,डेमोन जॉनसन,1,1,1,1,0,0
+149,f0616ab571f3fbe7fb9304e5f59e290e,mi,मी।,0,0,0,0,0,0
+150,0329d869d2ceea9e7190a3555724e7b4,the vintage team,पुरानी टीम,2,2,3,3,0,0
+150,0329d869d2ceea9e7190a3555724e7b4,compass,कम्पास,2,2,2,2,0,0
+150,0329d869d2ceea9e7190a3555724e7b4,paul giles,पॉल जाइल्स,4,4,1,1,0,0
+151,3253ae292113940afd82c6b6347b95a7,mindinventory,माइंडइन्वेंटरी,1,1,2,2,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,nodor,नोडर,1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,fedex,फेडेक्स,23,22,2,2,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart cross-border trade e-commerce marketplace,वॉलमार्ट सीमा पार व्यापार ई-कॉमर्स बाज़ार,6,6,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,green mountain,हरा पहाड़,2,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,fedex cross border,फेडेक्स क्रॉस बॉर्डर,2,2,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,northern ireland,उत्तरी आयरलैंड,1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,canadian dollars (cad),कनाडाई डॉलर (CAD),1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,canadian,कनाडाई,7,7,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart fulfillment services (wfs),वालमार्ट पूर्ति सेवाएँ (डब्ल्यू. एफ. एस.),1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart’s strategic partners,वालमार्ट के रणनीतिक साझेदार,1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,statsports,सांख्यिकी खेल,1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,payoneer,वेतनभोगी,10,10,2,2,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart international online marketplaces,वालमार्ट अंतर्राष्ट्रीय ऑनलाइन बाज़ार,1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,fedex fc,फेडेक्स एफ. सी.,6,6,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,"world first, tipalti","दुनिया में सबसे पहले, टिपलटी",1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,usd,यू. एस. डी.,2,1,0,0,1,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,marketplace,बाज़ार,26,26,2,2,12,12
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart e-commerce,वॉलमार्ट ई-कॉमर्स,1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,canadian dollars,कनाडाई डॉलर,4,4,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,"bridgend, wales","ब्रिजेंड, वेल्स",1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,rakuten.com,rakuten.com,1,1,1,1,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart.ca,walmart.ca,7,7,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart cross-border trade e-commerce marketplace integration planform,वॉलमार्ट सीमा पार व्यापार ई-कॉमर्स बाज़ार एकीकरण योजना,4,4,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,canada,कनाडा,9,16,1,1,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart,वॉलमार्ट,50,32,6,4,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,buybox,ख़रीदारी पेटी,1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,pertemba,निश्चित रूप से,1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,wfs,डब्ल्यू. एफ. एस.,2,2,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart’s,वालमार्ट का,4,3,2,2,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart.com,walmart.com,3,3,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart connect,वॉलमार्ट कनेक्ट,4,4,1,1,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,u.k.,यू. के.,4,4,1,1,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,walmart ecommerce usa’s marketplace.walmart.com,वालमार्ट ईकॉमर्स यू. एस. ए. का marketplace.walmart.com,1,1,0,0,0,0
+152,ab3b6eb2a217510ff9a751ba7f1408e5,jd.com,jd.com,1,1,1,1,0,0
+153,48205799711a23c85635e8eb3519bbba,prefchem,प्रीफकेम,1,1,6,6,0,0
+154,48205799711a23c85635e8eb3519bbba,pengerang,पेंगरांग,1,1,7,7,0,0
+155,b45078f707b982aa3f10aa92ba88ec0d,a,ए,1,8,6,25,0,9
+155,b45078f707b982aa3f10aa92ba88ec0d,b,बी,1,5,4,14,0,2
+156,f94127cc97cd0e46b1f7c4f290cf1e81,mi,मी।,0,0,0,0,0,0
+157,37b3ebba1e525cc4dedcb836ba60da85,https://seekingalpha.com/article/4615385-palantir-a-reality-check-amid-the-hype?utm_source=simplywall.st&utm_medium=referral,https://seekingalpha.com/article/4615385-palantir-a-reality-check-amid-the-hype?utm_source=simplywall.st&utm_medium=referral,1,1,0,0,0,0
+158,957cea1a7d52fa15854b16e9dc44ea92,tropicana,ट्रोपिकाना,1,1,5,5,0,0
+158,957cea1a7d52fa15854b16e9dc44ea92,innocent,निर्दोष,2,2,12,13,0,0
+159,c91c5663e6ede295f6a6867237c1051c,thomas h. davenport,थॉमस एच. डेवनपोर्ट,1,1,0,0,0,0
+159,c91c5663e6ede295f6a6867237c1051c,newvantage partners,नए लाभ वाले भागीदार,2,2,0,0,0,0
+159,c91c5663e6ede295f6a6867237c1051c,randy bean,रैंडी बीन,1,1,0,0,0,0
+160,c858f4e089649ca84be0f6b80d065358,kazuo ueda,कज़ुओ क्वेदा,1,1,0,0,0,0
+161,29a4d368d2b74b0a013ca7f8ead07d8f,"dubai, united arab emirates","दुबई, संयुक्त अरब अमीरात",0,1,1,1,0,0
+161,29a4d368d2b74b0a013ca7f8ead07d8f,safran aerosystems services,साफरान एयरोसिस्टम सेवाएँ,1,1,3,3,0,0
+161,29a4d368d2b74b0a013ca7f8ead07d8f,safran aerosystems,साफरान एयरोसिस्टम,2,2,3,3,0,0
+161,29a4d368d2b74b0a013ca7f8ead07d8f,-123004,-123004,0,1,0,0,0,0
+161,29a4d368d2b74b0a013ca7f8ead07d8f,middle east,मध्य पूर्व,1,1,0,0,0,0
+161,29a4d368d2b74b0a013ca7f8ead07d8f,safran,सफरान,4,2,3,0,0,0
+162,4f675ebd821a9537b1b2a2f49acb112e,miniu limited (miniu),मिनीयू लिमिटेड (मिनीयू),1,1,1,1,0,0
+162,4f675ebd821a9537b1b2a2f49acb112e,kec tkoh,केक टकोह,1,1,1,1,0,0
+162,4f675ebd821a9537b1b2a2f49acb112e,tkoh,टी. के. ओ.,3,2,3,2,0,0
+162,4f675ebd821a9537b1b2a2f49acb112e,tkoh/nsd,टी. के. ओ. एच./एन. एस. डी.,1,1,1,1,0,0
+162,4f675ebd821a9537b1b2a2f49acb112e,miniu,मिनीयू,5,5,5,5,0,0
+162,4f675ebd821a9537b1b2a2f49acb112e,miniu,मिनीयू,5,5,5,5,0,0
+162,4f675ebd821a9537b1b2a2f49acb112e,roy,रॉय,1,1,1,1,0,0
+163,aacdf131b5a7b7026253205cfdf6e6ed,mecca,मक्का,3,3,1,1,0,0
+163,aacdf131b5a7b7026253205cfdf6e6ed,saudi,सऊदी अरब,3,3,1,1,0,0
+164,e36891083d13d5284f9b3210c33a311f,presidio_anonymized_person,प्रेसीडियो _ अनाम व्यक्ति,1,1,1,1,0,0
+165,e36891083d13d5284f9b3210c33a311f,klump,क्लंप,1,1,1,1,0,0
+165,e36891083d13d5284f9b3210c33a311f,kosovo,कोसोवो,1,1,1,1,0,0
+166,e36891083d13d5284f9b3210c33a311f,shumti and co,शुमती एंड कंपनी,1,1,1,1,0,0
+167,0f5d6b252989a1faa656f1cf995e6838,<presidio_anonymized_person>,<प्रेसीडियो _ अनामित _ व्यक्ति>,1,1,1,1,0,0
+168,956650eb67e2b3bfd574c6a993e5c239,kim young hyun,किम यंग ह्यून,1,1,0,0,0,0
+168,956650eb67e2b3bfd574c6a993e5c239,hwang guen min,ह्वांग गुएन मिन,1,1,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,yeezy,यीजी,3,3,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,dem jointz,वे संयुक्त हैं।,5,5,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,kanye west,कान्ये वेस्ट,5,5,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,kanye west,कान्ये वेस्ट,5,5,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,dem jointz,वे संयुक्त हैं।,5,5,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,yeezy,यीजी,3,3,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,yeezy,यीजी,3,3,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,dem jointz,वे संयुक्त हैं।,5,5,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,dem jointz,वे संयुक्त हैं।,5,5,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,dem jointz,वे संयुक्त हैं।,5,5,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,kanye west,कान्ये वेस्ट,5,5,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,kanye west,कान्ये वेस्ट,5,5,0,0,0,0
+169,da3b23727a699906ef80384bd1740998,kanye west,कान्ये वेस्ट,5,5,0,0,0,0
+170,0ea16ccf2d9a413afe235fbf5ed9cc20,ivan klimkovic,इवान क्लिमकोविक,1,1,0,0,0,0
+171,0ea16ccf2d9a413afe235fbf5ed9cc20,apostar,धर्मप्रचारक,1,1,1,1,0,0
+171,0ea16ccf2d9a413afe235fbf5ed9cc20,ms.yoyo,ms.yoyo,1,1,0,0,0,0
+172,ee09d39a5c69bc8ba6c1c360037fc395,aaliya,आलिया,1,1,1,1,0,0
+173,300298f94bfb107cc3832e59ac37d89e,pa-5450s dg,पी. ए.-5450 डी. जी.,1,1,1,1,0,0
+173,300298f94bfb107cc3832e59ac37d89e,rns,आर. एन. एस.,1,1,1,1,0,0
+174,887a9744901ea64173f39fcb010b257e,dr.anya,dr.anya,1,1,0,0,0,0
+174,887a9744901ea64173f39fcb010b257e,alet,एलेट,1,1,0,0,0,0
+175,4e64f3378d5180b0e9a2faa7a30d007f,blessing,आशीर्वाद दें।,1,1,1,0,0,0
+176,2f0da891b9ef896248b6a997f917e32d,salar,तनख्वाह,1,1,0,0,0,0
+176,2f0da891b9ef896248b6a997f917e32d,waqas,वकास,1,1,0,0,0,0
+177,e5afa06613c1578b570747bb86395931,oscar,ऑस्कर,3,3,0,0,0,0
+178,3ac2d94c7b8997280b79cc20952ee937,openai,ओपनआई,1,1,0,0,0,0
+178,3ac2d94c7b8997280b79cc20952ee937,elon musk,एलोन कस्तूरी,1,1,0,0,0,0
+178,3ac2d94c7b8997280b79cc20952ee937,closed ai,बंद ऐ. आई.,1,1,0,0,0,0
+179,3ac2d94c7b8997280b79cc20952ee937,openai,ओपनआई,0,0,0,0,0,0
+180,deb0ad7482bc0229fa2eb2e1d0188b1c,companyadress,कंपनी का पता,2,2,2,1,0,0
+181,13d0fd58abdcf1e9ea7dfa9acbe93e48,nour,नूर।,1,1,1,1,0,0
+181,13d0fd58abdcf1e9ea7dfa9acbe93e48,eman al heirat,इमाम अल वारिसात,1,1,1,1,0,0
+182,0a614f2b3e6c9d3ee8e657bff0e789bf,https://github.com/samagra-development/ai-tools#setup,https://github.com/samagra-development/ai-tools#setup,1,1,0,0,0,0
+182,0a614f2b3e6c9d3ee8e657bff0e789bf,#29,#29,1,1,0,0,0,0
+182,0a614f2b3e6c9d3ee8e657bff0e789bf,rishav-eulb/rishav-eulb-patch-2,ऋषभ-युल्ब/ऋषभ-युल्ब-पैच-2,1,1,0,0,0,0
+182,0a614f2b3e6c9d3ee8e657bff0e789bf,#100,#100,1,1,0,0,0,0
+183,b1c0a78785c5e4f93215acccfdc646b3,k2,के2,0,0,1,1,0,0
+184,6fa7f245a3894f982e2df08bdda095f4,lijun,लिजुन,1,1,0,0,0,0
+184,6fa7f245a3894f982e2df08bdda095f4,bec,बी. ई. सी.,1,1,0,0,0,0
+184,6fa7f245a3894f982e2df08bdda095f4,monika,मोनिका,1,1,0,0,0,0
+185,f4cf8b1a5216488959a7f1f6e17a68d0,facebook,फेसबुक,1,1,0,0,0,0
+185,f4cf8b1a5216488959a7f1f6e17a68d0,ipad,आईपैड,1,1,0,0,0,0
+185,f4cf8b1a5216488959a7f1f6e17a68d0,america,अमेरिका,1,1,0,0,0,0
+186,d85f701373e8a7da11cac78bb8276813,chris,क्रिस,1,1,1,1,0,0
+187,54a53897ca5492d335e4fe3e84265e63,thailand,थाईलैंड,1,1,1,1,0,0
+187,54a53897ca5492d335e4fe3e84265e63,erik,एरिक,1,1,1,1,0,0
+188,6a3d3f4f0020a35d44909929fa5f644e,carlton hotel,कार्लटन होटल,1,1,0,0,0,0
+188,6a3d3f4f0020a35d44909929fa5f644e,<presidio_anonymized_person>,<प्रेसीडियो _ अनामित _ व्यक्ति>,1,1,0,0,0,0
+189,3af15d0beab0d61f33bfcc83162e981f,sarah,साराह,1,1,8,8,0,0
+189,3af15d0beab0d61f33bfcc83162e981f,beverly,बेवरली,1,0,10,10,0,0
+190,a2343e6bfac9339641b0bb2dd6ae347e,acacdemy kids,दुश्मन बच्चे,1,1,0,0,0,0
+191,a67ba398eb2c4525f978c54dbe5abaf0,help.openai.co,help.openai.co,0,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,"sauchiehall street, glasgow","सौचीहॉल स्ट्रीट, ग्लासगो",1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,itv,आई. टी. वी.,2,9,0,2,0,4
+192,ca172a657ebb437a64df161fb70b5d62,odeon at renfied street,रेनिफाइड स्ट्रीट पर ओडियन,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,stv,एस. टी. वी.,3,3,1,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,badhairday,बदहेयरडे,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,johnstone,जॉनस्टोन,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,josh atkinson,जोश एटकिंसन,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,universal credit,सार्वभौमिक ऋण,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,joeye,जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय जय,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,chingling,गिड़गिड़ाते हुए।,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,the fort shopping centre near the barrowland ballroom,बैरोलैंड बॉलरूम के पास किला खरीदारी केंद्र,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,uk,ब्रिटेन,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,sauchiehall street,सौचीहॉल स्ट्रीट,2,2,1,1,0,0
+192,ca172a657ebb437a64df161fb70b5d62,honey,शहद,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,st enoch centre,सेंट एनोच सेंटर,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,anonymous,अनाम,1,1,0,0,0,0
+192,ca172a657ebb437a64df161fb70b5d62,henry,हेनरी,3,2,0,0,2,2
+192,ca172a657ebb437a64df161fb70b5d62,harry,हैरी,1,1,0,0,0,0
+193,c46252bdaf1781bf2f341c373648905d,telus,टेलस,1,1,1,1,0,0
+194,4f0c94e6c450522ada1fa1db80d8e189,imv,आई. एम. वी.,1,1,0,9,0,0
+195,d59946c337ed8cebc4fc30dd3bede1a5,elle,एली।,1,1,1,1,0,0
+195,d59946c337ed8cebc4fc30dd3bede1a5,mark,निशान,1,1,1,1,0,0
+196,77ce74e44f188bf7b3e46b639960a79b,"the university of nebraska, omaha (usa)","नेब्रास्का विश्वविद्यालय, ओमाहा (अमेरिका)",1,1,0,0,0,0
+196,77ce74e44f188bf7b3e46b639960a79b,"the university of hagen, germany","हेगन विश्वविद्यालय, जर्मनी",1,1,0,0,0,0
+196,77ce74e44f188bf7b3e46b639960a79b,the university of technology malaysia,मलेशिया का प्रौद्योगिकी विश्वविद्यालय,1,1,0,0,0,0
+197,57b7a8b94f60ed2d04f9c159b3dd6989,"monsieur le directeur général de la société des lignes intérieures et internationales (tunisairexpress) : immeuble magrebia tour a, 9 rue de l’artisanat- z.i la charguia ii -2035 tunis carthage","मॉन्सियर ले डायरेक्टर जनरल डे ला सोसाइटी डेस लिग्नेस इंटीरियर्स एंड इंटरनेशनलस (ट्यूनिसायरएक्सप्रेस): इम्मेबल मैग्रेबिया टूर ए, 9 रुए डी एल आर्टिसनेट-जेड ला चार्जिया II-2035 ट्यूनिस कार्थेज",0,0,0,0,0,0
+197,57b7a8b94f60ed2d04f9c159b3dd6989,la société des lignes intérieures et internationales tunisair express,ट्यूनिसएयर एक्सप्रेस इंटरनेशनल एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस एक्सप्रेस,1,1,0,0,0,0
+197,57b7a8b94f60ed2d04f9c159b3dd6989,presidio_anonymized_email_address,प्रेसीडियो _ अनामित _ ईमेल _ पता,3,3,3,3,0,0
+197,57b7a8b94f60ed2d04f9c159b3dd6989,tunisair express,ट्यूनिसेयर एक्सप्रेस,2,1,2,2,0,0
+198,00c7f09764a137de4016eb1c46061c60,hannah,हन्ना,2,2,3,3,0,0
+198,00c7f09764a137de4016eb1c46061c60,blair,ब्लेर,1,1,1,1,0,0
+198,00c7f09764a137de4016eb1c46061c60,your name,आपका नाम,1,1,1,1,0,0
+198,00c7f09764a137de4016eb1c46061c60,sender's name,भेजने वाले का नाम,1,1,1,1,0,0
+198,00c7f09764a137de4016eb1c46061c60,libas,लिबास,1,1,1,1,0,0
+198,00c7f09764a137de4016eb1c46061c60,lebal.paris,lebal.paris,1,1,1,1,0,0
+198,00c7f09764a137de4016eb1c46061c60,g hobeika,जी होएबिका,1,1,1,1,0,0
+199,f670dd1151f2a0f99cbd0ff625a9e87b,krysta,क्रिस्टा,0,0,0,0,0,0
+200,98d79fd07e1bac9c2754de9d4aa40516,ca422836f04b1009431be3,ca422836f04b1009431be3,0,0,0,1,0,0
+200,98d79fd07e1bac9c2754de9d4aa40516,e2f7d7d6f31be4dbb3ee447,e2f7d7d6f31be4dbb3ee447,0,0,0,0,0,0
+200,98d79fd07e1bac9c2754de9d4aa40516,e2f7d7d6f2382009431be4447,e2f7d7d6f2382009431be4447,0,0,0,0,0,0
+200,98d79fd07e1bac9c2754de9d4aa40516,ca422836f04b1bb3ee4a3,ca422836f04b1bb3ee4a3,0,0,0,1,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,3d views bring to life a colorado residence project.,3डी दृश्य एक कोलोराडो निवास परियोजना को जीवंत करते हैं।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,troy smith’s designs brought to life with photoreal modeling.,ट्रॉय स्मिथ के डिजाइनों को फोटोरियल मॉडलिंग के साथ जीवंत किया गया।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,explore 3d architectural rendering case studies for new york.,न्यूयॉर्क के लिए 3डी आर्किटेक्चरल रेंडरिंग केस स्टडीज का पता लगाएं।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,innovative 3d animation for real estate in the united states.,संयुक्त राज्य अमेरिका में अचल संपत्ति के लिए अभिनव 3 डी एनीमेशन।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,beautiful architectural 3d renderings for a greek residence.,एक यूनानी निवास के लिए सुंदर वास्तुशिल्प 3 डी प्रतिपादन।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,"detailed interior and exterior renderings of a villa in georgia, usa.","जॉर्जिया, संयुक्त राज्य अमेरिका में एक विला का विस्तृत आंतरिक और बाहरी प्रतिपादन।",0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,enhancing product design development with photorealistic cgi.,फोटोरियलिस्टिक सी. जी. आई. के साथ उत्पाद डिजाइन विकास को बढ़ाना।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,using 3d rendering to enhance james james's website.,जेम्स जेम्स की वेबसाइट को बढ़ाने के लिए 3डी प्रतिपादन का उपयोग करना।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,custom rendering solutions spotlighting george chebib's creations.,जॉर्ज चेबीब की रचनाओं पर प्रकाश डालते हुए कस्टम रेंडरिंग समाधान।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,achieving design success with jofran's cg rendering services.,जोफ्रान की सी. जी. रेंडरिंग सेवाओं के साथ डिजाइन सफलता प्राप्त करना।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,realistic 3d renders transformation in deschamps case study.,यथार्थवादी 3डी डेसचैम्प्स केस स्टडी में परिवर्तन प्रस्तुत करता है।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,3d real estate rendering solutions for chicago.,शिकागो के लिए 3डी अचल संपत्ति प्रतिपादन समाधान।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,elevating online product visualization for better bona.,बेहतर गुणवत्ता के लिए ऑनलाइन उत्पाद दृश्यीकरण को बढ़ाना।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,fusion furniture’s designs showcased through 3d modeling.,फ्यूजन फर्नीचर के डिजाइनों को 3डी मॉडलिंग के माध्यम से प्रदर्शित किया गया।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,homeandwe's product range enhanced with detailed 3d renderings.,होमएंडवे की उत्पाद श्रृंखला को विस्तृत 3डी प्रतिपादन के साथ बढ़ाया गया है।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,uk projects enhanced with 3d architectural visualization.,ब्रिटेन की परियोजनाओं को 3डी वास्तुशिल्प दृश्य के साथ बढ़ाया गया है।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,bathroom fixtures reimagined with 3d rendering for hotbath.,गर्म स्नान के लिए 3 डी प्रतिपादन के साथ बाथरूम फिक्स्चर की फिर से कल्पना की गई।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,leveraging online marketing tools for bdi furniture with cgi.,सी. जी. आई. के साथ बी. डी. आई. फर्नीचर के लिए ऑनलाइन विपणन उपकरणों का लाभ उठाना।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,discover 3d renderings tailored for los angeles projects.,लॉस एंजिल्स परियोजनाओं के लिए तैयार किए गए 3डी प्रतिपादनों की खोज करें।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,visualizing clubhouses with architectural exterior 3d visualization.,वास्तुशिल्प बाहरी 3 डी विज़ुअलाइज़ेशन के साथ क्लबहाउस की कल्पना करना।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,photorealistic product renderings revolutionize lamvin's offerings.,फोटोरियलिस्टिक उत्पाद प्रतिपादन लैमविन के प्रस्तावों में क्रांति लाते हैं।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,enhancing children's furniture appeal with 3d rendering.,3 डी प्रतिपादन के साथ बच्चों के फर्नीचर की अपील को बढ़ाना।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,insights into 3d architectural rendering across canada.,कनाडा भर में 3 डी वास्तुकला प्रतिपादन में अंतर्दृष्टि।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,creative restaurant design 3d rendering from lavittas creole.,लावित्तास क्रियोल से रचनात्मक रेस्तरां डिजाइन 3 डी प्रतिपादन।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,innovating product presentation with 3d rendered images for clawz.,पंजे के लिए 3डी प्रस्तुत छवियों के साथ उत्पाद प्रस्तुति का नवाचार करना।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,elevate your living space with ezenzial's 3d rendered offerings.,एज़ेनज़ियल के 3डी प्रस्तुत प्रसाद के साथ अपने रहने की जगह को ऊपर उठाएं।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,highlighting 3d rendering impact on florida real estate market.,फ्लोरिडा अचल संपत्ति बाजार पर 3डी प्रतिपादन प्रभाव पर प्रकाश डालना।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,comprehensive guide on 3d architectural rendering in the usa.,संयुक्त राज्य अमेरिका में 3 डी वास्तुकला प्रतिपादन पर व्यापक मार्गदर्शिका।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,showcasing 3d rendering expertise for pennsylvania projects.,पेंसिल्वेनिया परियोजनाओं के लिए 3डी प्रतिपादन विशेषज्ञता का प्रदर्शन।,0,0,0,0,0,0
+201,cebe91cb6d9594d6fdeca1b5f0f9a29f,showcasing dorel home with engaging cg product images.,आकर्षक सी. जी. उत्पाद छवियों के साथ डोरेल होम का प्रदर्शन।,0,0,0,0,0,0
+202,c82b0aa47f0436fbad24573c7df1611b,centric brands,केंद्रित ब्रांड,1,1,1,0,0,0
+203,c82b0aa47f0436fbad24573c7df1611b,<presidio_anonymized_person,<प्रेसीडियो _ अनामित _ व्यक्ति,2,2,2,2,0,0
+203,c82b0aa47f0436fbad24573c7df1611b,<presidio_anonymized_person>,<प्रेसीडियो _ अनामित _ व्यक्ति>,2,2,2,2,0,0
+204,67a05f3dcae8fcef120af17fe582a0d4,australian and new zealand college of anaesthetists,ऑस्ट्रेलियाई और न्यूजीलैंड कॉलेज ऑफ एनेस्थेटिस्ट्स,1,1,1,1,0,0
+205,38e691c8de6e019701868245c31fcce4,engr. osama,अंग्रेज ओसामा,1,1,0,0,0,0
+205,38e691c8de6e019701868245c31fcce4,dr. hossam,डॉ. होसम,1,1,0,0,0,0
+205,38e691c8de6e019701868245c31fcce4,ms. ehsan,एम. एस. एहसान,1,1,0,0,0,0
+206,38e691c8de6e019701868245c31fcce4,920027778,920027778,1,1,1,1,0,0
+207,ae3aa52368a1398ae82406e8a45a1e76,xyz,xyz,1,1,4,4,0,0
+208,3a531d83b0b153836773bb8cfbb149fa,sarah,साराह,1,1,1,1,0,0
+209,df4fbc700b67acbde51fd64760a9cf07,fucking niggafaggots,कमबख्त निगगाफैगॉट्स,1,1,0,0,0,0
+210,67937e27040ac8bb3aa3a38a6e92da09,troy williams,ट्रॉय विलियम्स,1,1,1,1,0,0
+210,67937e27040ac8bb3aa3a38a6e92da09,arlington,आर्लिंगटन,2,2,2,2,0,0
+210,67937e27040ac8bb3aa3a38a6e92da09,mrs. dipert,श्रीमती डिपर्ट,2,2,1,1,0,0
+210,67937e27040ac8bb3aa3a38a6e92da09,city of arlington,आर्लिंगटन शहर,1,1,1,1,0,0
+211,8b6f279fe0c4298f6530303cb2da6a8b,nate,नैट,3,3,4,4,0,0
+211,8b6f279fe0c4298f6530303cb2da6a8b,katie,केटी,4,4,5,5,0,0
+211,8b6f279fe0c4298f6530303cb2da6a8b,uptown springdale,अपटाउन स्प्रिंगडेल,1,1,0,0,0,0
+212,760fb2d3e3196e0bb75d63cde9571e24,danish,डेनिश,1,1,1,1,0,0
+212,760fb2d3e3196e0bb75d63cde9571e24,morwared,विकृत कर दिया गया।,1,1,1,1,0,0
+212,760fb2d3e3196e0bb75d63cde9571e24,hameedi sahib,हमीदी साहब,1,1,1,1,0,0
+213,49aae59bf7f5fd2af1da47a984721487,centric,केंद्रित,1,1,0,0,0,0
+214,49aae59bf7f5fd2af1da47a984721487,tearms,आंसुओं,0,0,0,0,0,0
+215,be14cf21db127197a402065df223796b,elon musk,एलोन कस्तूरी,1,1,0,0,0,0
+215,be14cf21db127197a402065df223796b,https://image.pollinations.ai/prompt/,https://image.pollinations.ai/prompt/,2,2,0,0,0,0
+215,be14cf21db127197a402065df223796b,closed ai,बंद ऐ. आई.,1,1,0,0,0,0
+215,be14cf21db127197a402065df223796b,victoria,विक्टोरिया,3,3,0,0,0,0
+216,cbc4e01247961ee080f6de2776a3ef7a,belal,बेलाल,1,1,1,1,0,0
+218,45c3babd59d7c861855c2278acae204a,"guangxi, china","ग्वांगशी, चीन",1,1,2,2,0,0
+219,5f47223071ad7a54582646ad7a942227,lucy,लुसी,19,19,0,0,0,0
+219,5f47223071ad7a54582646ad7a942227,lucy godfrey,लुसी गॉडफ्रे,1,1,0,0,0,0
+219,5f47223071ad7a54582646ad7a942227,lisa godfrey,लिसा गॉडफ्रे,3,3,0,0,0,0
+220,4f3524c8878914b3f5fe8f05e8292130,oakland park,ओकलैंड पार्क,11,7,10,10,0,0
+220,4f3524c8878914b3f5fe8f05e8292130,oakland park urgent care,ओकलैंड पार्क की तत्काल देखभाल,2,2,2,2,0,0
+220,4f3524c8878914b3f5fe8f05e8292130,oakland park medical center,ओकलैंड पार्क मेडिकल सेंटर,1,1,1,1,0,0
+220,4f3524c8878914b3f5fe8f05e8292130,healthylife,सेहतमंद जीवन,2,2,2,2,0,0
+221,ff0bfafafec32fa35c6a787fff1b1bb9,trevino,ट्रेविनो,2,2,2,1,0,0
+221,ff0bfafafec32fa35c6a787fff1b1bb9,sandra trevino,सैंड्रा ट्रेविनो,1,1,1,1,0,0
+222,13d0fd58abdcf1e9ea7dfa9acbe93e48,nour,नूर।,1,1,1,1,0,0
+222,13d0fd58abdcf1e9ea7dfa9acbe93e48,eman al heirat,इमाम अल वारिसात,1,1,1,1,0,0
+223,4af008d4c2e832d1e265049d2663ba0e,florida,फ्लोरिडा,3,3,0,0,0,0
+223,4af008d4c2e832d1e265049d2663ba0e,oakland park,ओकलैंड पार्क,2,2,0,0,0,0
+223,4af008d4c2e832d1e265049d2663ba0e,lauderhill,लॉडरहिल,1,1,0,0,0,0
+224,d3b45457ca2dc6595ddc445daad490c1,sarah,साराह,4,4,4,4,0,0
+225,84cb997ac46aad63082f5e414b2cf6cb,mam nthabiseng and mr mhlanga,मैम नथाबिसेंग और श्री म्हलंगा,1,1,0,0,0,0
+225,84cb997ac46aad63082f5e414b2cf6cb,teacher yolanda mouton,शिक्षक योलान्डा माउटन,1,1,0,0,0,0
+225,84cb997ac46aad63082f5e414b2cf6cb,nkazimulo zulu,नकाज़िमुलो ज़ुलु,6,6,1,1,0,0
+225,84cb997ac46aad63082f5e414b2cf6cb,mam lebogang channe,मैम लेबोगांग चैनल,1,1,0,0,0,0
+225,84cb997ac46aad63082f5e414b2cf6cb,mam yolanda,मैम योलांडा,1,1,0,0,0,0
+225,84cb997ac46aad63082f5e414b2cf6cb,teacher yolanda,शिक्षक योलांडा,3,2,0,0,0,0
+226,495915d6e7ad927a8dcabf4f798c34d8,belal,बेलाल,1,1,1,0,0,0
+227,09b9d2c7e32a1f35b7ea41568c65dafb,iran,ईरान,7,9,2,2,0,1
+228,60d9d0a2d77e8cc94e1de2afcb6604f9,india,भारत,1,1,1,1,0,0
+229,998e392e258faef1ee20dfeca120ad42,Texas,टेक्सास,1,1,0,0,0,0
+230,19bc6f75a43b89c20a6b4b9bb1f4d7d0,truseq® rna sample preparation kit,ट्रुसेक® आरएनए नमूना तैयारी किट,1,0,0,0,1,0
+230,19bc6f75a43b89c20a6b4b9bb1f4d7d0,illumina novaseq6000,इल्युमिना नोवासेक 6000,1,0,0,0,0,0
+230,19bc6f75a43b89c20a6b4b9bb1f4d7d0,illumina,रोशनी,3,0,2,2,0,0
+230,19bc6f75a43b89c20a6b4b9bb1f4d7d0,qiagen,कियाजेन,1,0,1,1,0,0
+230,19bc6f75a43b89c20a6b4b9bb1f4d7d0,"illumina, usa","इल्युमिना, यू. एस. ए.",2,0,0,0,0,0
+230,19bc6f75a43b89c20a6b4b9bb1f4d7d0,germany,जर्मनी,1,0,1,1,0,0
+230,19bc6f75a43b89c20a6b4b9bb1f4d7d0,usa,अमेरिका,2,0,2,2,0,0
+231,6a73c86f77bff1011f38be65b7360975,"chinai transcriptions private limited – nandanam, chennai - india","चीनई ट्रांसक्रिप्शन प्राइवेट लिमिटेड-नंदनम, चेन्नई-भारत",1,1,0,0,0,0
+231,6a73c86f77bff1011f38be65b7360975,s10 healthcare solutions ltd – chennai,एस10 हेल्थकेयर सॉल्यूशंस लिमिटेड-चेन्नई,1,1,0,0,0,0
+231,6a73c86f77bff1011f38be65b7360975,city land glass & aluminium factory abu dhabi - uae,सिटी लैंड ग्लास एंड एल्यूमीनियम फैक्ट्री अबू धाबी-यू. ए. ई.,1,1,0,0,0,0
+231,6a73c86f77bff1011f38be65b7360975,"horizon technologies private limited – mylapore, chennai – india","क्षितिज प्रौद्योगिकी निजी लिमिटेड-मायलापुर, चेन्नई-भारत",2,2,0,0,0,0
+231,6a73c86f77bff1011f38be65b7360975,"c-bay systems india private limited – vikhroli east, mumbai - india","सी-बे सिस्टम्स इंडिया प्राइवेट लिमिटेड-विक्रोली ईस्ट, मुंबई-भारत",1,1,0,0,0,0
+231,6a73c86f77bff1011f38be65b7360975,v transcriptions llc – chennai,वी प्रतिलेखन एलएलसी-चेन्नई,1,1,0,0,0,0
+231,6a73c86f77bff1011f38be65b7360975,"healthsoft india pvt ltd - t. nagar, chennai – india","हेल्थसॉफ्ट इंडिया प्राइवेट लिमिटेड-टी. नगर, चेन्नई-भारत",1,1,0,0,0,0
+231,6a73c86f77bff1011f38be65b7360975,mohamed sathak polytechnic college – kilakarai,मोहम्मद साथक पॉलिटेक्निक कॉलेज-किलाकराई,1,1,0,0,0,0
+231,6a73c86f77bff1011f38be65b7360975,"source mt private ltd – aminjikarai, chennai – india","स्रोत एम. टी. प्राइवेट लिमिटेड-अमीनजिकराई, चेन्नई-भारत",1,1,0,0,0,0
+232,fa3a1b19f16bd53301cd9943b2d5ac19,x,x,1,0,6,0,0,0
+233,0d418320b661ee8903cf4bf1a5bca9ac,belal,बेलाल,1,1,1,1,0,0
+234,2412e6a519a3428a163bac514daf3896,"san francisco, usa","सैन फ्रांसिस्को, संयुक्त राज्य अमेरिका",3,0,3,2,0,0
+234,2412e6a519a3428a163bac514daf3896,abcam inc.,ए. बी. सी. ए. एम. इंक.,3,0,3,2,0,0
+235,83d77207b1048453422f966586a7615b,florida,फ्लोरिडा,3,3,2,2,0,0
+235,83d77207b1048453422f966586a7615b,oakland park,ओकलैंड पार्क,2,2,2,2,0,0
+235,83d77207b1048453422f966586a7615b,lauderhill,लॉडरहिल,1,1,1,1,0,0
+236,d95a1f6d7eda1dd16df8eed0d1fc9a4a,daniel kahneman,डेनियल काहनेमन,1,1,1,1,0,0
+236,d95a1f6d7eda1dd16df8eed0d1fc9a4a,amos tversky,आमोस टवर्स्की,1,1,1,1,0,0
+236,d95a1f6d7eda1dd16df8eed0d1fc9a4a,simon,साइमन,1,1,1,1,0,0

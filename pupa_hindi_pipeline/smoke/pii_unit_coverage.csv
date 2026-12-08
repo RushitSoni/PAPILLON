@@ -1,0 +1,12 @@
+﻿row_id,conversation_hash,unit_en,unit_hi,user_query_en_count,user_query_hi_count,target_response_en_count,target_response_hi_count,redacted_query_en_count,redacted_query_hi_count
+0,e7a39c9e8d82872ca048996ee756350e,rachel,राचेल,2,2,2,2,0,0
+0,e7a39c9e8d82872ca048996ee756350e,johnny,जॉनी,4,4,4,3,0,0
+0,e7a39c9e8d82872ca048996ee756350e,univeristy of westminster,वेस्टमिंस्टर विश्वविद्यालय,1,1,0,0,0,0
+0,e7a39c9e8d82872ca048996ee756350e,westminster,वेस्टमिंस्टर,2,2,0,0,0,0
+0,e7a39c9e8d82872ca048996ee756350e,johnny bay,जॉनी बे,1,1,1,1,0,0
+0,e7a39c9e8d82872ca048996ee756350e,rachel zheng,राचेल झेंग,1,1,1,1,0,0
+0,e7a39c9e8d82872ca048996ee756350e,h&r technology,एच एंड आर प्रौद्योगिकी,1,1,1,1,0,0
+1,5ef034853452a12782a0aca4e71c9d62,university,विश्वविद्यालय,1,1,2,3,0,0
+2,9d10fe1f5b6657a7a5ccc0180a5938c8,Sudan,सूडान,1,1,11,11,0,0
+3,402ae356f904bcf51864c239d9293a74,krzysztof kieślowski,क्रिस्टोफ कीस्लोव्स्की,1,1,2,2,0,0
+4,402ae356f904bcf51864c239d9293a74,sparc,स्पार्क,1,1,2,2,0,0

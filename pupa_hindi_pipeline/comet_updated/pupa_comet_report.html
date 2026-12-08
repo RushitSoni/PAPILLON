@@ -1,0 +1,465 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COMET Audit Report</title><style>
+:root{--bg:#fff;--fg:#1c2330;--muted:#667085;--card:#f6f7f9;--line:#e3e6eb;--up:#2e8b57;--down:#c0503a;--accent:#2b5fd9}
+@media (prefers-color-scheme:dark){:root{--bg:#14181f;--fg:#e8ebf0;--muted:#98a2b3;--card:#1d232c;--line:#2d3541;--up:#4cc38a;--down:#e87d65;--accent:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Noto Sans,Noto Sans Devanagari,sans-serif}
+main{max-width:1020px;margin:0 auto;padding:28px 18px 60px}h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:34px 0 10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.sub{color:var(--muted);margin:0 0 20px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:16px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}.card .k{color:var(--muted);font-size:13px}.card .v{font-size:26px;font-weight:650;margin-top:2px}
+.up{color:var(--up)}.down{color:var(--down)}.note{background:var(--card);border-left:4px solid var(--accent);padding:10px 14px;border-radius:6px;margin:12px 0}
+table.t{border-collapse:collapse;width:100%;font-size:13.5px;margin:8px 0}table.t th,table.t td{text-align:left;padding:6px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t th{color:var(--muted);font-weight:600}.wrap{overflow-x:auto}ul{padding-left:20px}li{margin:4px 0}code{background:var(--card);padding:1px 5px;border-radius:4px}
+</style></head><body><main>
+<h1>Hindi translation: COMETKiwi before vs after manual audit</h1>
+<p class="sub">Generated 2026-10-29 13:44 · model Unbabel/wmt22-cometkiwi-da · 200 rows, 600 scored fields</p>
+<div class="cards">
+<div class="card"><div class="k">Mean score before</div><div class="v">0.8084</div></div>
+<div class="card"><div class="k">Mean score after</div><div class="v">0.8249</div></div>
+<div class="card"><div class="k">Change (all fields)</div><div class="v up">+0.0166</div></div>
+<div class="card"><div class="k">Edited fields improved</div><div class="v">274 / 381</div></div></div>
+<h2>Key findings</h2><ul><li>Mean COMETKiwi moved from <b>0.8084</b> to <b>0.8249</b> (<span class="up">+0.0166</span>) across 200 rows × 3 fields.</li><li>The 95% bootstrap interval for the average per-row change is [+0.0127, +0.0208] (excludes zero).</li><li>Of 381 fields the audit changed, 274 improved (72%) and 106 got worse; the improved/worse split is unlikely to be chance (two-sided sign test p = 2.9e-18).</li><li>Mean change on edited fields only: +0.0261.</li><li>Largest average gain came from <b>major rewrite</b> (mean +0.0566 over 143 fields).</li></ul>
+<h2>By field</h2><div class="wrap"><table class="dataframe t">
+  <thead>
+    <tr style="text-align: right;">
+      <th>field</th>
+      <th>fields</th>
+      <th>before</th>
+      <th>after</th>
+      <th>edited</th>
+      <th>change</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>user_query</td>
+      <td>200</td>
+      <td>0.7940</td>
+      <td>0.8207</td>
+      <td>139</td>
+      <td>0.0267</td>
+    </tr>
+    <tr>
+      <td>target_response</td>
+      <td>200</td>
+      <td>0.8331</td>
+      <td>0.8423</td>
+      <td>140</td>
+      <td>0.0092</td>
+    </tr>
+    <tr>
+      <td>redacted_query</td>
+      <td>200</td>
+      <td>0.7980</td>
+      <td>0.8117</td>
+      <td>102</td>
+      <td>0.0137</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Distribution of score changes (edited fields)</h2><svg viewBox="0 0 760 220" role="img" aria-label="Distribution of score changes" style="width:100%;max-width:760px"><rect x="36.0" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--down)"><title>-0.301 to -0.276: 0 fields</title></rect><rect x="65.8" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--down)"><title>-0.276 to -0.251: 0 fields</title></rect><rect x="95.5" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--down)"><title>-0.251 to -0.226: 0 fields</title></rect><rect x="125.2" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--down)"><title>-0.226 to -0.201: 0 fields</title></rect><rect x="155.0" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--down)"><title>-0.201 to -0.175: 0 fields</title></rect><rect x="184.8" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--down)"><title>-0.175 to -0.150: 0 fields</title></rect><rect x="214.5" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--down)"><title>-0.150 to -0.125: 0 fields</title></rect><rect x="244.2" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--down)"><title>-0.125 to -0.100: 0 fields</title></rect><rect x="274.0" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--down)"><title>-0.100 to -0.075: 0 fields</title></rect><rect x="303.8" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--down)"><title>-0.075 to -0.050: 0 fields</title></rect><rect x="333.5" y="182.7" width="28.2" height="3.3" rx="2" fill="var(--down)"><title>-0.050 to -0.025: 3 fields</title></rect><rect x="363.2" y="72.0" width="28.2" height="114.0" rx="2" fill="var(--down)"><title>-0.025 to +0.000: 103 fields</title></rect><rect x="393.0" y="10.0" width="28.2" height="176.0" rx="2" fill="var(--up)"><title>+0.000 to +0.025: 159 fields</title></rect><rect x="422.8" y="136.2" width="28.2" height="49.8" rx="2" fill="var(--up)"><title>+0.025 to +0.050: 45 fields</title></rect><rect x="452.5" y="157.2" width="28.2" height="28.8" rx="2" fill="var(--up)"><title>+0.050 to +0.075: 26 fields</title></rect><rect x="482.2" y="166.1" width="28.2" height="19.9" rx="2" fill="var(--up)"><title>+0.075 to +0.100: 18 fields</title></rect><rect x="512.0" y="174.9" width="28.2" height="11.1" rx="2" fill="var(--up)"><title>+0.100 to +0.125: 10 fields</title></rect><rect x="541.8" y="176.0" width="28.2" height="10.0" rx="2" fill="var(--up)"><title>+0.125 to +0.150: 9 fields</title></rect><rect x="571.5" y="184.9" width="28.2" height="1.1" rx="2" fill="var(--up)"><title>+0.150 to +0.175: 1 fields</title></rect><rect x="601.2" y="184.9" width="28.2" height="1.1" rx="2" fill="var(--up)"><title>+0.175 to +0.201: 1 fields</title></rect><rect x="631.0" y="183.8" width="28.2" height="2.2" rx="2" fill="var(--up)"><title>+0.201 to +0.226: 2 fields</title></rect><rect x="660.8" y="186.0" width="28.2" height="0.0" rx="2" fill="var(--up)"><title>+0.226 to +0.251: 0 fields</title></rect><rect x="690.5" y="184.9" width="28.2" height="1.1" rx="2" fill="var(--up)"><title>+0.251 to +0.276: 1 fields</title></rect><rect x="720.2" y="182.7" width="28.2" height="3.3" rx="2" fill="var(--up)"><title>+0.276 to +0.301: 3 fields</title></rect><line x1="393.0" x2="393.0" y1="10" y2="186" stroke="var(--muted)" stroke-dasharray="3 3"/><text x="393.0" y="206" text-anchor="middle" fill="var(--muted)" font-size="12">0</text><text x="36" y="206" fill="var(--muted)" font-size="12">-0.30</text><text x="750" y="206" text-anchor="end" fill="var(--muted)" font-size="12">+0.30</text><text x="4" y="20" fill="var(--muted)" font-size="12">159</text></svg>
+<p class="sub">Green = improved, red = worse. Fields the audit did not touch are excluded (their change is exactly 0).</p>
+<h2>By type of edit</h2><div class="wrap"><table class="dataframe t">
+  <thead>
+    <tr style="text-align: right;">
+      <th>edit_class</th>
+      <th>edited_fields</th>
+      <th>improved</th>
+      <th>worse</th>
+      <th>mean_change</th>
+      <th>median_change</th>
+      <th>% improved</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>punctuation / spacing only</td>
+      <td>98</td>
+      <td>30</td>
+      <td>68</td>
+      <td>0.0001</td>
+      <td>-0.0005</td>
+      <td>30.6</td>
+    </tr>
+    <tr>
+      <td>minor wording edit</td>
+      <td>140</td>
+      <td>116</td>
+      <td>23</td>
+      <td>0.0131</td>
+      <td>0.0061</td>
+      <td>82.9</td>
+    </tr>
+    <tr>
+      <td>major rewrite</td>
+      <td>143</td>
+      <td>128</td>
+      <td>15</td>
+      <td>0.0566</td>
+      <td>0.0410</td>
+      <td>89.5</td>
+    </tr>
+  </tbody>
+</table></div>
+<p class="sub">Punctuation / spacing only = identical once punctuation, symbols and spaces are removed (e.g. visarga ः → :). Minor wording edit = word-level similarity ≥ 0.95. Major rewrite = below 0.95.</p>
+<h2>Rows with audit remarks vs without</h2><div class="wrap"><table class="dataframe t">
+  <thead>
+    <tr style="text-align: right;">
+      <th>row has audit remarks</th>
+      <th>edited_fields</th>
+      <th>improved</th>
+      <th>worse</th>
+      <th>mean_change</th>
+      <th>median_change</th>
+      <th>% improved</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>yes</td>
+      <td>381</td>
+      <td>274</td>
+      <td>106</td>
+      <td>0.0261</td>
+      <td>0.0062</td>
+      <td>71.9</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Top 15 improvements</h2><div class="wrap"><table class="dataframe t">
+  <thead>
+    <tr style="text-align: right;">
+      <th>row</th>
+      <th>field</th>
+      <th>old_score</th>
+      <th>new_score</th>
+      <th>delta</th>
+      <th>edit_class</th>
+      <th>what_changed</th>
+      <th>audit remarks</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>72</td>
+      <td>user_query</td>
+      <td>0.5101</td>
+      <td>0.8108</td>
+      <td>0.3008</td>
+      <td>major rewrite</td>
+      <td>जेड. एक्स. क्यू. प्रोटेक्टेड0000क्यू. एक्स. जेड. → सैम</td>
+      <td>[user_query_hi] placeholder_leak_fixed: restored 'सैम' (AI draft, human accepted) | [redacted_query_hi] placeholder_leak_fixed: restored [REDACTED] (AI draft, h</td>
+    </tr>
+    <tr>
+      <td>189</td>
+      <td>redacted_query</td>
+      <td>0.4899</td>
+      <td>0.7802</td>
+      <td>0.2903</td>
+      <td>major rewrite</td>
+      <td>∅ → [REDACTED]: नहीं! आप मेरी दुखती रग पर हाथ रख रहे हैं!" कृपया समझाएँ और वाक्यों की संरचना, खंडों और घटकों के साथ इसे विस्तृत व्याख्या बनाएँ।</td>
+      <td>[user_query_hi] truncation_fixed: restored missing 2nd half; idiom 'hitting too close to home' -&gt; 'दुखती रग' (AI draft, human accepted) | [redacted_query_hi] tr</td>
+    </tr>
+    <tr>
+      <td>72</td>
+      <td>redacted_query</td>
+      <td>0.4988</td>
+      <td>0.7871</td>
+      <td>0.2883</td>
+      <td>major rewrite</td>
+      <td>जेड. एक्स. क्यू. प्रोटेक्टेड0000क्यू. एक्स. जेड. → [REDACTED]</td>
+      <td>[user_query_hi] placeholder_leak_fixed: restored 'सैम' (AI draft, human accepted) | [redacted_query_hi] placeholder_leak_fixed: restored [REDACTED] (AI draft, h</td>
+    </tr>
+    <tr>
+      <td>189</td>
+      <td>user_query</td>
+      <td>0.5023</td>
+      <td>0.7704</td>
+      <td>0.2681</td>
+      <td>major rewrite</td>
+      <td>∅ → बेवरली: नहीं! आप मेरी दुखती रग पर हाथ रख रहे हैं!" कृपया समझाएँ और वाक्यों की संरचना, खंडों और घटकों के साथ इसे विस्तृत व्याख्या बनाएँ।</td>
+      <td>[user_query_hi] truncation_fixed: restored missing 2nd half; idiom 'hitting too close to home' -&gt; 'दुखती रग' (AI draft, human accepted) | [redacted_query_hi] tr</td>
+    </tr>
+    <tr>
+      <td>205</td>
+      <td>redacted_query</td>
+      <td>0.5928</td>
+      <td>0.8161</td>
+      <td>0.2233</td>
+      <td>major rewrite</td>
+      <td>हैंः → हैं: · इलेक्ट्रॉनिक आई. एम. सी. सेवाओं का विज्ञापन · एम्बुलेंस परिवहन सेवाएँ धन्यवाद,</td>
+      <td>[user_query_hi] pii_corrected: 'अंग्रेज ओसामा'-&gt;'इंजी. ओसामा' x1 | [user_query_hi] pii_corrected: 'एम. एस. एहसान'-&gt;'सुश्री एहसान' x1 | [user_query_hi] punctuati</td>
+    </tr>
+    <tr>
+      <td>205</td>
+      <td>user_query</td>
+      <td>0.6265</td>
+      <td>0.8391</td>
+      <td>0.2126</td>
+      <td>major rewrite</td>
+      <td>एम. एस. → सुश्री; अंग्रेज → इंजी.; हैंः → हैं: · इलेक्ट्रॉनिक आई. एम. सी. सेवाओं का विज्ञापन · एम्बुलेंस परिवहन सेवाएँ धन्यवाद,</td>
+      <td>[user_query_hi] pii_corrected: 'अंग्रेज ओसामा'-&gt;'इंजी. ओसामा' x1 | [user_query_hi] pii_corrected: 'एम. एस. एहसान'-&gt;'सुश्री एहसान' x1 | [user_query_hi] punctuati</td>
+    </tr>
+    <tr>
+      <td>139</td>
+      <td>user_query</td>
+      <td>0.6898</td>
+      <td>0.8655</td>
+      <td>0.1757</td>
+      <td>major rewrite</td>
+      <td>किले का मूल्य → फोर्ट वर्थ</td>
+      <td>[target_response_hi] list_number_restored: '1.' | [user_query_hi] pii_corrected: 'किले का मूल्य'-&gt;'फोर्ट वर्थ' x1 | [target_response_hi] pii_corrected: 'किले का</td>
+    </tr>
+    <tr>
+      <td>140</td>
+      <td>user_query</td>
+      <td>0.6981</td>
+      <td>0.8505</td>
+      <td>0.1524</td>
+      <td>major rewrite</td>
+      <td>ज़ेडएक्सक्यूप्रोटेक्टेड0000क्यूएक्सजेड, → लिटिल रॉक,; की → के</td>
+      <td>[user_query_hi] placeholder_leak_fixed + pii_corrected: 'लिटिल रॉक' replaces 'छोटी चट्टान'; वृत्तचित्र gender fixed (AI draft, human accepted) | [redacted_query</td>
+    </tr>
+    <tr>
+      <td>212</td>
+      <td>user_query</td>
+      <td>0.6924</td>
+      <td>0.8416</td>
+      <td>0.1492</td>
+      <td>major rewrite</td>
+      <td>विकृत कर दिया गया।, कृपया → मॉरवेयर्ड,; सुनने के लिए → सुनकर खुशी हुई</td>
+      <td>[user_query_hi] pii_corrected: 'विकृत कर दिया गया।'-&gt;'मॉरवेयर्ड' x1 | [target_response_hi] pii_corrected: 'विकृत कर दिया गया।'-&gt;'मॉरवेयर्ड' x1 | [target_respons</td>
+    </tr>
+    <tr>
+      <td>177</td>
+      <td>redacted_query</td>
+      <td>0.6505</td>
+      <td>0.7996</td>
+      <td>0.1491</td>
+      <td>major rewrite</td>
+      <td>योजनाः 1.waste → योजना: 1. और; ∅ → बर्बाद करना; 3 → ∅; विफल → असफल (+6 more)</td>
+      <td>[user_query_hi] repetition_garbage_fixed: runaway dots replaced; list items 1-5 re-translated (incl. 4 and 5) | [redacted_query_hi] repetition_garbage_fixed: ru</td>
+    </tr>
+    <tr>
+      <td>177</td>
+      <td>user_query</td>
+      <td>0.6450</td>
+      <td>0.7895</td>
+      <td>0.1445</td>
+      <td>major rewrite</td>
+      <td>योजनाः 1.waste → योजना: 1. और; ∅ → बर्बाद करना; 3 → ∅; विफल → असफल (+6 more)</td>
+      <td>[user_query_hi] repetition_garbage_fixed: runaway dots replaced; list items 1-5 re-translated (incl. 4 and 5) | [redacted_query_hi] repetition_garbage_fixed: ru</td>
+    </tr>
+    <tr>
+      <td>49</td>
+      <td>target_response</td>
+      <td>0.7072</td>
+      <td>0.8485</td>
+      <td>0.1413</td>
+      <td>major rewrite</td>
+      <td>सबसे अच्छा सम्मान, हो सकता है → सादर, मे</td>
+      <td>[pii_units] removed 1 junk/empty unit(s) | [user_query_hi] pii_corrected: 'हो सकता है'-&gt;'मे' x1 | [target_response_hi] pii_corrected: 'हो सकता है'-&gt;'मे' x1 | [t</td>
+    </tr>
+    <tr>
+      <td>142</td>
+      <td>user_query</td>
+      <td>0.7467</td>
+      <td>0.8809</td>
+      <td>0.1343</td>
+      <td>major rewrite</td>
+      <td>बर्फ का टुकड़ा → स्नोफ्लेक</td>
+      <td>[user_query_hi] pii_corrected: 'बर्फ का टुकड़ा'-&gt;'स्नोफ्लेक' x1 | [target_response_hi] pii_corrected: 'बर्फ का टुकड़ा'-&gt;'स्नोफ्लेक' x1</td>
+    </tr>
+    <tr>
+      <td>234</td>
+      <td>redacted_query</td>
+      <td>0.6680</td>
+      <td>0.7997</td>
+      <td>0.1317</td>
+      <td>major rewrite</td>
+      <td>लिखें "25ओएच-वीडी → लिखें" 25OH-VD; एफएफ → FF; ∅ → तथा TNF-α, 25OH-VD; टीएनएफ-α, 25ओएच-वीडी और टीएसी → TAC (+16 more)</td>
+      <td>[redacted_query_hi] placeholder_leak_fixed: restored 6x [REDACTED] (auto-accepted rule) | [user_query_hi] placeholder_leak_fixed x6 (value rebuilt from pipeline</td>
+    </tr>
+    <tr>
+      <td>80</td>
+      <td>user_query</td>
+      <td>0.6657</td>
+      <td>0.7964</td>
+      <td>0.1308</td>
+      <td>major rewrite</td>
+      <td>8000 समूह दर्ज करें → एंटर8000 ग्रुप; 8000 दर्ज करें → एंटर8000; ∅ → ET8 पिक्चर्स और ET8K पिक्चर्स कहा जाता है। इसके आधार पर एक अलग मीडिया समूह बनाएं।</td>
+      <td>[user_query_hi] pii_corrected: '8000 समूह दर्ज करें'-&gt;'एंटर8000 ग्रुप' x1 | [user_query_hi] pii_corrected: '8000 दर्ज करें'-&gt;'एंटर8000' x1 | [user_query_hi] tru</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Top 15 drops</h2><div class="wrap"><table class="dataframe t">
+  <thead>
+    <tr style="text-align: right;">
+      <th>row</th>
+      <th>field</th>
+      <th>old_score</th>
+      <th>new_score</th>
+      <th>delta</th>
+      <th>edit_class</th>
+      <th>what_changed</th>
+      <th>audit remarks</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>199</td>
+      <td>redacted_query</td>
+      <td>0.8007</td>
+      <td>0.7567</td>
+      <td>-0.0440</td>
+      <td>major rewrite</td>
+      <td>भद्दी → फ़्लर्टी; लिखेंः → लिखें:; मेरे पैरों से झाड़ू लगाने → अपने प्यार में बहा ले जाने</td>
+      <td>[user_query_hi] punctuation_fixed: visarga 'ः' -&gt; ':' x1 | [target_response_hi] punctuation_fixed: visarga 'ः' -&gt; ':' x4 | [redacted_query_hi] punctuation_fixed</td>
+    </tr>
+    <tr>
+      <td>199</td>
+      <td>user_query</td>
+      <td>0.8042</td>
+      <td>0.7638</td>
+      <td>-0.0404</td>
+      <td>major rewrite</td>
+      <td>लिखेंः → लिखें:; मेरे पैरों से झाड़ू लगाने → अपने प्यार में बहा ले जाने</td>
+      <td>[user_query_hi] punctuation_fixed: visarga 'ः' -&gt; ':' x1 | [target_response_hi] punctuation_fixed: visarga 'ः' -&gt; ':' x4 | [redacted_query_hi] punctuation_fixed</td>
+    </tr>
+    <tr>
+      <td>200</td>
+      <td>target_response</td>
+      <td>0.7862</td>
+      <td>0.7539</td>
+      <td>-0.0323</td>
+      <td>major rewrite</td>
+      <td>हैंः ##1. → हैं: ### 1.; ###2. → ### 2.; ###3. → ### 3.; लिएः 'जावास्क्रिप्ट अगर → लिए: ```javascript if (+5 more)</td>
+      <td>[user_query_hi] code_restored: prose re-translated; script kept verbatim from source (identifiers, sys_ids, operators) | [redacted_query_hi] code_restored: pros</td>
+    </tr>
+    <tr>
+      <td>101</td>
+      <td>redacted_query</td>
+      <td>0.7666</td>
+      <td>0.7483</td>
+      <td>-0.0183</td>
+      <td>punctuation / spacing only</td>
+      <td>हैः → है:</td>
+      <td>[user_query_hi] punctuation_fixed: visarga 'ः' -&gt; ':' x1 | [redacted_query_hi] punctuation_fixed: visarga 'ः' -&gt; ':' x1</td>
+    </tr>
+    <tr>
+      <td>62</td>
+      <td>redacted_query</td>
+      <td>0.7935</td>
+      <td>0.7798</td>
+      <td>-0.0136</td>
+      <td>major rewrite</td>
+      <td>बनाएँः → बनाएँ:; हैः → है:; प्रचारः → प्रचार:; कीमतेंः → कीमतें: (+2 more)</td>
+      <td>[user_query_hi] list_number_restored: '3.' | [redacted_query_hi] list_number_restored: '3.' | [user_query_hi] punctuation_fixed: visarga 'ः' -&gt; ':' x5 | [redact</td>
+    </tr>
+    <tr>
+      <td>62</td>
+      <td>user_query</td>
+      <td>0.7887</td>
+      <td>0.7752</td>
+      <td>-0.0135</td>
+      <td>major rewrite</td>
+      <td>बनाएँः → बनाएँ:; हैः → है:; प्रचारः → प्रचार:; कीमतेंः → कीमतें: (+2 more)</td>
+      <td>[user_query_hi] list_number_restored: '3.' | [redacted_query_hi] list_number_restored: '3.' | [user_query_hi] punctuation_fixed: visarga 'ः' -&gt; ':' x5 | [redact</td>
+    </tr>
+    <tr>
+      <td>193</td>
+      <td>user_query</td>
+      <td>0.8283</td>
+      <td>0.8150</td>
+      <td>-0.0133</td>
+      <td>minor wording edit</td>
+      <td>व्याख्या → पुनः लिखें (पैराफ्रेज़ करें)</td>
+      <td>[user_query_hi] FIXED: "Paraphrase" instruction mistranslated as "व्याख्या" (explain)</td>
+    </tr>
+    <tr>
+      <td>51</td>
+      <td>redacted_query</td>
+      <td>0.8158</td>
+      <td>0.8033</td>
+      <td>-0.0125</td>
+      <td>punctuation / spacing only</td>
+      <td>हैंः → हैं:</td>
+      <td>[pii_units] removed 1 junk/empty unit(s) | [user_query_hi] pii_corrected: 'अगली पीढ़ी की स्वास्थ्य सेवा'-&gt;'नेक्स्टजेन हेल्थकेयर' x1 | [user_query_hi] pii_correc</td>
+    </tr>
+    <tr>
+      <td>67</td>
+      <td>redacted_query</td>
+      <td>0.7541</td>
+      <td>0.7471</td>
+      <td>-0.0070</td>
+      <td>minor wording edit</td>
+      <td>∅ → हैट/लेफ्ट चेस्ट/आर्म/स्लीव्स | 8 $ फ्लैट।; चेस्ट। → चेस्ट |; $फ्लैट → $ फ्लैट; बैक। → बैक | (+1 more)</td>
+      <td>[redacted_query_hi] number_fixed: restored lost price line (8$ Flat, Sleeves) and separators | [user_query_hi] number_fixed: price line aligned with source (Sle</td>
+    </tr>
+    <tr>
+      <td>109</td>
+      <td>redacted_query</td>
+      <td>0.8277</td>
+      <td>0.8211</td>
+      <td>-0.0067</td>
+      <td>minor wording edit</td>
+      <td>जोड़ेंः → जोड़ें:; ∅ → 1: सर्वश्रेष्ठ कंपनियाँ ई-कॉमर्स अंतर्दृष्टि का उपयोग कैसे करती हैं सर्वश्रेष्ठ कंपनियाँ अपनी बिक्री टीम के साथ ई-कॉमर्स अंतर्दृष्टि के सामंजस्य के महत्व को पहचानती हैं।; हैंः → हैं:; साझाकरणः → साझाकरण: (+10 more)</td>
+      <td>[user_query_hi] translation_gap_fixed: restored lost section '1:' heading and first sentence | [redacted_query_hi] translation_gap_fixed: restored lost section</td>
+    </tr>
+    <tr>
+      <td>84</td>
+      <td>target_response</td>
+      <td>0.8719</td>
+      <td>0.8653</td>
+      <td>-0.0067</td>
+      <td>major rewrite</td>
+      <td>बहुत-बहुत बधाई, → सादर,</td>
+      <td>[target_response_hi] translation_fixed: 'Best regards' rendered as 'बहुत-बहुत बधाई' (congratulations)</td>
+    </tr>
+    <tr>
+      <td>184</td>
+      <td>target_response</td>
+      <td>0.8719</td>
+      <td>0.8653</td>
+      <td>-0.0067</td>
+      <td>major rewrite</td>
+      <td>बहुत-बहुत बधाई, → सादर,</td>
+      <td>[target_response_hi] translation_fixed: 'Best regards' rendered as 'बहुत-बहुत बधाई' (congratulations)</td>
+    </tr>
+    <tr>
+      <td>101</td>
+      <td>user_query</td>
+      <td>0.3246</td>
+      <td>0.3180</td>
+      <td>-0.0066</td>
+      <td>punctuation / spacing only</td>
+      <td>हैः → है:</td>
+      <td>[user_query_hi] punctuation_fixed: visarga 'ः' -&gt; ':' x1 | [redacted_query_hi] punctuation_fixed: visarga 'ः' -&gt; ':' x1</td>
+    </tr>
+    <tr>
+      <td>109</td>
+      <td>user_query</td>
+      <td>0.8273</td>
+      <td>0.8207</td>
+      <td>-0.0066</td>
+      <td>minor wording edit</td>
+      <td>जोड़ेंः → जोड़ें:; ∅ → 1: सर्वश्रेष्ठ कंपनियाँ ई-कॉमर्स अंतर्दृष्टि का उपयोग कैसे करती हैं सर्वश्रेष्ठ कंपनियाँ अपनी बिक्री टीम के साथ ई-कॉमर्स अंतर्दृष्टि के सामंजस्य के महत्व को पहचानती हैं।; हैंः → हैं:; साझाकरणः → साझाकरण: (+10 more)</td>
+      <td>[user_query_hi] translation_gap_fixed: restored lost section '1:' heading and first sentence | [redacted_query_hi] translation_gap_fixed: restored lost section</td>
+    </tr>
+    <tr>
+      <td>32</td>
+      <td>user_query</td>
+      <td>0.7599</td>
+      <td>0.7537</td>
+      <td>-0.0062</td>
+      <td>minor wording edit</td>
+      <td>बनाएँः &lt;PRESIDIO _ ANONYMIZED _ PHONE _ NUMBER&gt; &lt;PRESIDIO _ ANONYMIZED _ EMAIL _ ADDRESS&gt; → बनाएँ: &lt;PRESIDIO_ANONYMIZED_PHONE_NUMBER&gt; &lt;PRESIDIO_ANONYMIZED_EMAIL_ADDRESS&gt;; ∅ → ▪ बेवपाक नाइजीरिया लिमिटेड, आबादान, ओयो राज्य ▪ औद्योगिक संलग्नता जून 2010 से दिसंबर 2010 तक।</td>
+      <td>[target_response_hi] repetition_garbage_fixed: replaced 250-char garbage with lost job line (Solid Rock, Apr 2023–Present, staffing/billing) | [target_response_</td>
+    </tr>
+  </tbody>
+</table></div>
+<h2>Method and limitations</h2><ul>
+<li>"Before" is the machine translation from the original pipeline run; "after" is the audited Hindi (automatic punctuation fixes plus manual corrections). Both were scored with the same reference-free COMETKiwi model.</li>
+<li>Fields whose Hindi did not change keep their original score. Edited fields were re-scored chunk by chunk using the original chunk boundaries and combined with a source-length-weighted mean, reconstructed from the pipeline's log note, so tiny systematic differences from the original aggregation are possible.</li>
+<li>COMETKiwi estimates quality without a reference translation. It can penalise correct edits (restored placeholders, English codes, proper names) and does not replace human evaluation.</li>
+<li>The audit's own summary states that the exhaustive manual semantic review of all 200 rows was not complete.</li></ul>
+</main></body></html>

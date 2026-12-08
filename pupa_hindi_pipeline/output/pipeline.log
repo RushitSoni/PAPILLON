@@ -1,0 +1,74 @@
+2026-10-22 14:36:48,091 WARNING conversation_hash has 40 duplicate values; rows are keyed by row_id (position) instead.
+2026-10-22 14:36:50,107 INFO Loading tokenizer/model: ai4bharat/indictrans2-en-indic-1B (revision=None)
+2026-10-22 14:36:51,037 INFO Model limits: max_source_positions=256 max_target_positions=256 -> chunk budget=200, max_new_tokens=254
+2026-10-22 14:36:51,066 INFO Translating 554 unique PII units
+2026-10-22 14:38:11,213 INFO Processed 10/237 rows
+2026-10-22 14:38:57,466 INFO Processed 20/237 rows
+2026-10-22 14:39:36,099 INFO Processed 30/237 rows
+2026-10-22 14:40:14,003 WARNING conversation_hash has 40 duplicate values; rows are keyed by row_id (position) instead.
+2026-10-22 14:40:15,898 INFO Loading tokenizer/model: ai4bharat/indictrans2-en-indic-1B (revision=None)
+2026-10-22 14:40:16,924 INFO Model limits: max_source_positions=256 max_target_positions=256 -> chunk budget=200, max_new_tokens=254
+2026-10-22 14:40:16,932 INFO Translating 554 unique PII units
+2026-10-22 14:41:37,127 INFO Processed 10/237 rows
+2026-10-22 14:42:23,225 INFO Processed 20/237 rows
+2026-10-22 14:43:01,667 INFO Processed 30/237 rows
+2026-10-22 14:44:30,838 INFO Processed 40/237 rows
+2026-10-22 14:45:47,002 INFO Processed 50/237 rows
+2026-10-22 14:46:18,973 INFO Processed 60/237 rows
+2026-10-22 14:47:01,855 INFO Processed 70/237 rows
+2026-10-22 14:48:02,114 INFO Processed 80/237 rows
+2026-10-22 14:48:36,722 INFO Processed 90/237 rows
+2026-10-22 14:49:52,049 INFO Processed 100/237 rows
+2026-10-22 14:50:24,736 INFO Processed 110/237 rows
+2026-10-22 14:51:02,104 INFO Processed 120/237 rows
+2026-10-22 14:51:57,236 INFO Processed 130/237 rows
+2026-10-22 14:52:54,096 INFO Processed 140/237 rows
+2026-10-22 14:53:32,515 INFO Processed 150/237 rows
+2026-10-22 14:56:21,517 INFO Processed 160/237 rows
+2026-10-22 14:57:16,776 INFO Processed 170/237 rows
+2026-10-22 14:58:42,580 INFO Processed 180/237 rows
+2026-10-22 14:59:51,191 INFO Processed 190/237 rows
+2026-10-22 15:01:04,533 INFO Processed 200/237 rows
+2026-10-22 15:01:29,813 INFO Processed 210/237 rows
+2026-10-22 15:04:04,625 INFO Processed 220/237 rows
+2026-10-22 15:05:06,285 INFO Processed 230/237 rows
+2026-10-22 15:05:46,449 INFO Processed 237/237 rows
+2026-10-22 15:05:46,705 INFO Finished. rows=237 flagged=88 -> /home/s202511018/pupa_hindi_pipeline/output/pupa_tnb_hindi.csv
+2026-10-22 18:53:32,072 WARNING conversation_hash has 40 duplicate values; rows are keyed by row_id (position) instead.
+2026-10-22 18:53:32,117 INFO Resuming from /home/s202511018/pupa_hindi_pipeline/output/checkpoint.csv
+2026-10-22 18:53:34,022 INFO Loading tokenizer/model: ai4bharat/indictrans2-en-indic-1B (revision=None)
+2026-10-22 18:53:35,514 INFO Model limits: max_source_positions=256 max_target_positions=256 -> chunk budget=200, max_new_tokens=254
+2026-10-22 18:53:36,142 INFO Processed 10/237 rows
+2026-10-22 18:53:36,612 INFO Processed 20/237 rows
+2026-10-22 18:53:37,089 INFO Processed 30/237 rows
+2026-10-22 18:53:37,559 INFO Processed 40/237 rows
+2026-10-22 18:53:38,023 INFO Processed 50/237 rows
+2026-10-22 18:53:38,489 INFO Processed 60/237 rows
+2026-10-22 18:53:38,964 INFO Processed 70/237 rows
+2026-10-22 18:53:39,703 INFO Processed 80/237 rows
+2026-10-22 18:53:40,373 INFO Processed 90/237 rows
+2026-10-22 18:53:40,841 INFO Processed 100/237 rows
+2026-10-22 18:53:41,317 INFO Processed 110/237 rows
+2026-10-22 18:53:41,781 INFO Processed 120/237 rows
+2026-10-22 18:53:42,244 INFO Processed 130/237 rows
+2026-10-22 18:53:42,707 INFO Processed 140/237 rows
+2026-10-22 18:53:43,170 INFO Processed 150/237 rows
+2026-10-22 18:53:43,682 INFO Processed 160/237 rows
+2026-10-22 18:53:44,144 INFO Processed 170/237 rows
+2026-10-22 18:53:44,605 INFO Processed 180/237 rows
+2026-10-22 18:53:45,067 INFO Processed 190/237 rows
+2026-10-22 18:53:45,528 INFO Processed 200/237 rows
+2026-10-22 18:53:45,990 INFO Processed 210/237 rows
+2026-10-22 18:53:46,466 INFO Processed 220/237 rows
+2026-10-22 18:53:46,935 INFO Processed 230/237 rows
+2026-10-22 18:53:47,263 INFO Processed 237/237 rows
+2026-10-22 18:53:47,857 INFO Loading COMETKiwi Unbabel/wmt22-cometkiwi-da
+2026-10-22 18:53:48,145 INFO Lightning automatically upgraded your loaded checkpoint from v1.8.2 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint hf_cache/hub/models--Unbabel--wmt22-cometkiwi-da/snapshots/1ad785194e391eebc6c53e2d0776cada8f83179a/checkpoints/model.ckpt`
+2026-10-22 18:53:51,238 INFO Encoder model frozen.
+2026-10-22 18:53:51,785 INFO GPU available: True (cuda), used: True
+2026-10-22 18:53:51,785 INFO TPU available: False, using: 0 TPU cores
+2026-10-22 18:53:51,785 INFO 💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+2026-10-22 18:53:51,785 INFO 💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+2026-10-22 18:53:51,785 INFO You are using a CUDA device ('NVIDIA RTX PRO 6000 Blackwell Server Edition') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+2026-10-22 18:53:51,785 INFO LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+2026-10-22 18:54:03,090 INFO Finished. rows=237 flagged=88 -> /home/s202511018/pupa_hindi_pipeline/output/pupa_tnb_hindi.csv

@@ -1,0 +1,22 @@
+{
+  "input_rows": 237,
+  "output_rows": 237,
+  "row_count_preserved": true,
+  "duplicate_conversation_hashes": 40,
+  "row_ids_unique": true,
+  "translated_columns": [
+    "user_query",
+    "target_response",
+    "redacted_query",
+    "pii_units"
+  ],
+  "quality_records": 1420,
+  "flagged_records": 88,
+  "unique_pii_units": 576,
+  "pii_status_counts": {
+    "ok": 532,
+    "kept_no_latin_letters_or_literal": 22,
+    "model_returned_latin": 22
+  },
+  "note": "Automatic checks and COMETKiwi do not replace human evaluation; report this limitation."
+}

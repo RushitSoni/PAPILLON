@@ -1,0 +1,8 @@
+rows: 200
+fields reused from old run: 219
+fields re-scored: 381
+user_query: mean new COMETKiwi = 0.8207 (n=200)
+target_response: mean new COMETKiwi = 0.8423 (n=200)
+redacted_query: mean new COMETKiwi = 0.8117 (n=200)
+re-scored fields with an old score: mean delta = +0.0261 (n=381)
+Note: whole_field rows may be truncated at 512 tokens by the model; compare chunk_realigned/reused rows first.

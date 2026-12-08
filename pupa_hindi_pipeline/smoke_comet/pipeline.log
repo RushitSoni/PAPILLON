@@ -1,0 +1,15 @@
+2026-10-22 18:49:56,560 WARNING conversation_hash has 1 duplicate values; rows are keyed by row_id (position) instead.
+2026-10-22 18:49:58,509 INFO Loading tokenizer/model: ai4bharat/indictrans2-en-indic-1B (revision=None)
+2026-10-22 18:50:00,130 INFO Model limits: max_source_positions=256 max_target_positions=256 -> chunk budget=200, max_new_tokens=254
+2026-10-22 18:50:00,138 INFO Translating 11 unique PII units
+2026-10-22 18:50:17,449 INFO Processed 5/5 rows
+2026-10-22 18:50:18,441 INFO Loading COMETKiwi Unbabel/wmt22-cometkiwi-da
+2026-10-22 18:50:37,759 INFO Lightning automatically upgraded your loaded checkpoint from v1.8.2 to v2.6.6. To apply the upgrade to your files permanently, run `python -m pytorch_lightning.utilities.upgrade_checkpoint hf_cache/hub/models--Unbabel--wmt22-cometkiwi-da/snapshots/1ad785194e391eebc6c53e2d0776cada8f83179a/checkpoints/model.ckpt`
+2026-10-22 18:50:40,943 INFO Encoder model frozen.
+2026-10-22 18:50:41,281 INFO GPU available: True (cuda), used: True
+2026-10-22 18:50:41,281 INFO TPU available: False, using: 0 TPU cores
+2026-10-22 18:50:41,281 INFO 💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+2026-10-22 18:50:41,281 INFO 💡 Tip: For seamless cloud uploads and versioning, try installing [litmodels](https://pypi.org/project/litmodels/) to enable LitModelCheckpoint, which syncs automatically with the Lightning model registry.
+2026-10-22 18:50:41,282 INFO You are using a CUDA device ('NVIDIA RTX PRO 6000 Blackwell Server Edition') that has Tensor Cores. To properly utilize them, you should set `torch.set_float32_matmul_precision('medium' | 'high')` which will trade-off precision for performance. For more details, read https://pytorch.org/docs/stable/generated/torch.set_float32_matmul_precision.html#torch.set_float32_matmul_precision
+2026-10-22 18:50:41,282 INFO LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+2026-10-22 18:50:42,689 INFO Finished. rows=5 flagged=2 -> /home/s202511018/pupa_hindi_pipeline/smoke_comet/pupa_tnb_hindi.csv

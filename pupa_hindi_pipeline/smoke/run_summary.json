@@ -1,0 +1,20 @@
+{
+  "input_rows": 5,
+  "output_rows": 5,
+  "row_count_preserved": true,
+  "duplicate_conversation_hashes": 1,
+  "row_ids_unique": true,
+  "translated_columns": [
+    "user_query",
+    "target_response",
+    "redacted_query",
+    "pii_units"
+  ],
+  "quality_records": 15,
+  "flagged_records": 2,
+  "unique_pii_units": 11,
+  "pii_status_counts": {
+    "ok": 11
+  },
+  "note": "Automatic checks and COMETKiwi do not replace human evaluation; report this limitation."
+}

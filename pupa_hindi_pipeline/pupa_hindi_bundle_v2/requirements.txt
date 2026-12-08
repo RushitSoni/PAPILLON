@@ -1,0 +1,8 @@
+pandas>=2.0,<3.0
+transformers>=4.40,<5.0
+sentencepiece>=0.1.99
+accelerate>=0.28
+IndicTransToolkit
+# Optional: only needed with --comet (model is gated on Hugging Face; accept its license + `huggingface-cli login`)
+unbabel-comet>=2.2,<3.0
+# Pin exact versions once a smoke test works:  pip freeze | grep -iE "torch|transformers|indic|comet|pandas|sentencepiece"
