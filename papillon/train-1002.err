@@ -1,0 +1,140 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   1%|          | 3/291 [00:00<00:16, 17.91it/s]Loading weights:   5%|▍         | 14/291 [00:00<00:05, 53.24it/s]Loading weights:   7%|▋         | 20/291 [00:00<00:06, 42.00it/s]Loading weights:   9%|▉         | 27/291 [00:00<00:05, 48.65it/s]Loading weights:  11%|█▏        | 33/291 [00:00<00:06, 40.67it/s]Loading weights:  13%|█▎        | 38/291 [00:00<00:06, 37.89it/s]Loading weights:  15%|█▍        | 43/291 [00:01<00:06, 38.47it/s]Loading weights:  16%|█▋        | 48/291 [00:01<00:05, 41.09it/s]Loading weights:  18%|█▊        | 53/291 [00:01<00:05, 40.55it/s]Loading weights:  20%|█▉        | 58/291 [00:01<00:07, 32.06it/s]Loading weights:  22%|██▏       | 65/291 [00:01<00:05, 38.78it/s]Loading weights:  24%|██▍       | 70/291 [00:01<00:08, 26.95it/s]Loading weights:  27%|██▋       | 79/291 [00:02<00:06, 35.02it/s]Loading weights:  29%|██▉       | 84/291 [00:02<00:06, 34.03it/s]Loading weights:  31%|███▏      | 91/291 [00:02<00:06, 32.48it/s]Loading weights:  33%|███▎      | 95/291 [00:02<00:08, 22.77it/s]Loading weights:  34%|███▍      | 100/291 [00:03<00:07, 26.34it/s]Loading weights:  36%|███▌      | 104/291 [00:03<00:06, 27.71it/s]Loading weights:  37%|███▋      | 108/291 [00:03<00:06, 28.95it/s]Loading weights:  43%|████▎     | 124/291 [00:03<00:03, 54.90it/s]Loading weights:  45%|████▌     | 131/291 [00:03<00:03, 47.12it/s]Loading weights:  47%|████▋     | 137/291 [00:03<00:03, 42.13it/s]Loading weights:  49%|████▉     | 142/291 [00:04<00:05, 25.17it/s]Loading weights:  53%|█████▎    | 154/291 [00:04<00:03, 37.71it/s]Loading weights:  56%|█████▋    | 164/291 [00:04<00:03, 39.81it/s]Loading weights:  58%|█████▊    | 170/291 [00:04<00:03, 35.74it/s]Loading weights:  62%|██████▏   | 179/291 [00:04<00:02, 39.90it/s]Loading weights:  63%|██████▎   | 184/291 [00:05<00:02, 40.82it/s]Loading weights:  65%|██████▍   | 189/291 [00:05<00:02, 39.80it/s]Loading weights:  67%|██████▋   | 195/291 [00:05<00:02, 33.87it/s]Loading weights:  70%|███████   | 205/291 [00:05<00:01, 44.96it/s]Loading weights:  73%|███████▎  | 211/291 [00:05<00:01, 47.00it/s]Loading weights:  76%|███████▋  | 222/291 [00:05<00:01, 51.12it/s]Loading weights:  79%|███████▉  | 231/291 [00:05<00:01, 57.20it/s]Loading weights:  82%|████████▏ | 238/291 [00:06<00:01, 42.24it/s]Loading weights:  84%|████████▍ | 244/291 [00:06<00:01, 44.13it/s]Loading weights:  88%|████████▊ | 256/291 [00:06<00:00, 55.78it/s]Loading weights:  91%|█████████ | 264/291 [00:06<00:00, 44.26it/s]Loading weights:  93%|█████████▎| 272/291 [00:06<00:00, 44.97it/s]Loading weights:  96%|█████████▌| 278/291 [00:07<00:00, 35.77it/s]Loading weights: 100%|██████████| 291/291 [00:07<00:00, 39.89it/s]
+  0%|          | 0/129 [00:00<?, ?it/s]Traceback (most recent call last):
+  File "/home/s202511018/papillon/train_lora.py", line 145, in <module>
+    main()
+    ~~~~^^
+  File "/home/s202511018/papillon/train_lora.py", line 124, in main
+    trainer.train()
+    ~~~~~~~~~~~~~^^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/trainer.py", line 1427, in train
+    return inner_training_loop(
+        args=args,
+    ...<2 lines>...
+        ignore_keys_for_eval=ignore_keys_for_eval,
+    )
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/trainer.py", line 1509, in _inner_training_loop
+    self._run_epoch(
+    ~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<9 lines>...
+        steps_trained_in_current_epoch=steps_trained_in_current_epoch,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/trainer.py", line 1737, in _run_epoch
+    tr_loss_step = self.training_step(model, inputs, num_items_in_batch)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/trainer.py", line 1909, in training_step
+    loss = self.compute_loss(model, inputs, num_items_in_batch=num_items_in_batch)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/trainer.py", line 1981, in compute_loss
+    outputs = model(**inputs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/s202511018/.local/lib/python3.13/site-packages/accelerate/utils/operations.py", line 926, in forward
+    return model_forward(*args, **kwargs)
+  File "/home/s202511018/.local/lib/python3.13/site-packages/accelerate/utils/operations.py", line 914, in __call__
+    return convert_to_fp32(self.model_forward(*args, **kwargs))
+                           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/amp/autocast_mode.py", line 44, in decorate_autocast
+    return func(*args, **kwargs)
+  File "/home/s202511018/.local/lib/python3.13/site-packages/peft/peft_model.py", line 2120, in forward
+    return self.base_model(
+           ~~~~~~~~~~~~~~~^
+        input_ids=input_ids,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/s202511018/.local/lib/python3.13/site-packages/peft/tuners/tuners_utils.py", line 359, in forward
+    return self.model(*args, **kwargs)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/utils/generic.py", line 900, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/models/llama/modeling_llama.py", line 474, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ~~~~~~~~~~^
+        input_ids=input_ids,
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/utils/generic.py", line 976, in wrapper
+    output = func(self, *args, **kwargs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/utils/output_capturing.py", line 248, in wrapper
+    outputs = func(self, *args, **kwargs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/models/llama/modeling_llama.py", line 411, in forward
+    hidden_states = decoder_layer(
+        hidden_states,
+    ...<5 lines>...
+        **kwargs,
+    )
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/modeling_layers.py", line 92, in __call__
+    return self._gradient_checkpointing_func(partial(super().__call__, **kwargs), *args)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/_compile.py", line 54, in inner
+    return disable_fn(*args, **kwargs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/_dynamo/eval_frame.py", line 1298, in _fn
+    return fn(*args, **kwargs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/utils/checkpoint.py", line 518, in checkpoint
+    ret = function(*args, **kwargs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/models/llama/modeling_llama.py", line 316, in forward
+    hidden_states, _ = self.self_attn(
+                       ~~~~~~~~~~~~~~^
+        hidden_states=hidden_states,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/models/llama/modeling_llama.py", line 276, in forward
+    attn_output, attn_weights = attention_interface(
+                                ~~~~~~~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/transformers/integrations/sdpa_attention.py", line 92, in sdpa_attention_forward
+    attn_output = torch.nn.functional.scaled_dot_product_attention(
+        query,
+    ...<6 lines>...
+        **sdpa_kwargs,
+    )
+RuntimeError: cuDNN Frontend error: CUDNN_BACKEND_TENSOR_DESCRIPTOR cudnnFinalize failedptrDesc->finalize() cudnn_status: CUDNN_STATUS_SUBLIBRARY_VERSION_MISMATCH
+  0%|          | 0/129 [00:01<?, ?it/s]

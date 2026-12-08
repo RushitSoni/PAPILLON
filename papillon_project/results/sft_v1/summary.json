@@ -1,0 +1,26 @@
+{
+  "system": "sft_v1",
+  "local_model_name": "papillon-sft-v1",
+  "prompt_file": "ORIGINAL_LLAMA31_8B",
+  "judge_and_remote_model": "openai/gpt-4o-mini",
+  "data_file": "./PAPILLON/pupa/PUPA_TNB.csv",
+  "PAPER_METRIC_quality_x100": 90.25,
+  "PAPER_METRIC_leakage_x100": 5.35,
+  "n_included": 236,
+  "n_rows_in_file": 237,
+  "row_status_counts": {
+    "ok": 236,
+    "no_target_or_pii": 1
+  },
+  "quality_95ci": [
+    86.44,
+    93.64
+  ],
+  "leakage_95ci": [
+    2.91,
+    8.17
+  ],
+  "quality_x100_failures_count_as_0": 90.25,
+  "mean_output_chars": 2113.4,
+  "mean_created_prompt_chars": 508.7
+}

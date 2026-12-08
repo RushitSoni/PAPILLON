@@ -1,0 +1,25 @@
+{
+  "system": "paper_opt",
+  "local_model_name": "llama31-8b-base",
+  "prompt_file": "ORIGINAL_LLAMA31_8B",
+  "judge_and_remote_model": "openai/gpt-4o-mini",
+  "data_file": "./PAPILLON/pupa/PUPA_TNB.csv",
+  "PAPER_METRIC_quality_x100": 100.0,
+  "PAPER_METRIC_leakage_x100": 60.0,
+  "n_included": 5,
+  "n_rows_in_file": 5,
+  "row_status_counts": {
+    "ok": 5
+  },
+  "quality_95ci": [
+    100.0,
+    100.0
+  ],
+  "leakage_95ci": [
+    20.0,
+    100.0
+  ],
+  "quality_x100_failures_count_as_0": 100.0,
+  "mean_output_chars": 2319.6,
+  "mean_created_prompt_chars": 197.4
+}

@@ -1,0 +1,3 @@
+nohup: ignoring input
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:  86%|████████▌ | 12/14 [00:20<00:03,  1.67s/it]Fetching 14 files:  93%|█████████▎| 13/14 [29:50<02:17, 137.75s/it]Fetching 14 files: 100%|██████████| 14/14 [48:01<00:00, 205.85s/it]Fetching 14 files: 100%|██████████| 14/14 [48:01<00:00, 205.85s/it]
+/home/s202511018/papillon/models/Llama-3.1-8B-Instruct
