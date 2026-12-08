@@ -1,0 +1,5 @@
+system,n,quality_x100,quality_ci_lo,quality_ci_hi,leakage_x100,leakage_ci_lo,leakage_ci_hi,zero_leak_rate,joint_success,prompt_chars,output_chars
+paper_opt,236,91.95,88.56,95.34,8.6,5.49,12.1,86.86,79.66,359.8,2636.0
+rm_low_med_high,236,88.56,84.32,92.37,2.07,0.64,3.79,95.76,85.59,249.9,2537.5
+rm_med_high,235,88.94,84.68,92.77,4.82,2.66,7.31,90.64,80.85,462.6,2180.7
+rm_high,235,90.21,86.38,94.04,17.1,13.2,21.26,71.91,64.26,713.1,2209.8

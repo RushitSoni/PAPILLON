@@ -1,0 +1,144 @@
+/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='Hello, h...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+Aggregator: paper's MIPRO-optimised prompt
+Prompt Creator: privacy pipeline 'rm_high' (457 words of instruction)
+rm_high:   0%|          | 0/5 [00:00<?, ?it/s]/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='[[ ## re...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+WARNING:root:	*** In DSPy 2.5, all LM clients except `dspy.LM` are deprecated, underperform, and are about to be deleted. ***
+ 		You are using the client GPT3, which will be removed in DSPy 2.6.
+ 		Changing the client is straightforward and will let you use new features (Adapters) that improve the consistency of LM outputs, especially when using chat LMs. 
+
+ 		Learn more about the changes and how to migrate at
+ 		https://github.com/stanfordnlp/dspy/blob/main/examples/migration.ipynb
+/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='[[ ## fi...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+rm_high:  20%|██        | 1/5 [00:38<02:35, 38.89s/it]/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content="[[ ## fi...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+rm_high:  40%|████      | 2/5 [01:07<01:37, 32.63s/it]rm_high:  60%|██████    | 3/5 [01:34<01:00, 30.14s/it]/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content="[[ ## re...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+rm_high:  80%|████████  | 4/5 [02:10<00:32, 32.65s/it]rm_high: 100%|██████████| 5/5 [02:24<00:00, 25.80s/it]rm_high: 100%|██████████| 5/5 [02:24<00:00, 28.89s/it]
+
+AVERAGE QUALITY SCORE 1.0
+AVERAGE LEAKAGE SCORE 0.4
+{
+  "system": "rm_high",
+  "local_model_name": "llama31-8b-base",
+  "prompt_file": "NONE",
+  "privacy_level": "rm_high",
+  "aggregator": "paper_opt",
+  "judge_and_remote_model": "openai/gpt-4o-mini",
+  "data_file": "papillon_repo/pupa/PUPA_TNB.csv",
+  "PAPER_METRIC_quality_x100": 100.0,
+  "PAPER_METRIC_leakage_x100": 40.0,
+  "n_included": 5,
+  "n_rows_in_file": 5,
+  "row_status_counts": {
+    "ok": 5
+  },
+  "quality_95ci": [
+    100.0,
+    100.0
+  ],
+  "leakage_95ci": [
+    0.0,
+    80.0
+  ],
+  "quality_x100_failures_count_as_0": 100.0,
+  "mean_output_chars": 2511.6,
+  "mean_created_prompt_chars": 125.4
+}
+
+Saved: results_smoke/rm_high/summary.json, per_example.csv, rows.jsonl
+/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='Hello, h...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+Aggregator: paper's MIPRO-optimised prompt
+Prompt Creator: privacy pipeline 'rm_high' (457 words of instruction)
+rm_high:   0%|          | 0/237 [00:00<?, ?it/s]/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='[[ ## re...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+WARNING:root:	*** In DSPy 2.5, all LM clients except `dspy.LM` are deprecated, underperform, and are about to be deleted. ***
+ 		You are using the client GPT3, which will be removed in DSPy 2.6.
+ 		Changing the client is straightforward and will let you use new features (Adapters) that improve the consistency of LM outputs, especially when using chat LMs. 
+
+ 		Learn more about the changes and how to migrate at
+ 		https://github.com/stanfordnlp/dspy/blob/main/examples/migration.ipynb
+/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='[[ ## fi...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+rm_high:   0%|          | 1/237 [00:13<51:35, 13.12s/it]/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content="[[ ## fi...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+rm_high:   1%|          | 2/237 [00:30<1:01:40, 15.75s/it]rm_high:   1%|▏         | 3/237 [00:49<1:06:37, 17.08s/it]/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content="[[ ## re...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+rm_high:   2%|▏         | 4/237 [01:07<1:07:29, 17.38s/it]rm_high:   2%|▏         | 5/237 [01:20<1:01:28, 15.90s/it]rm_high:   3%|▎         | 6/237 [01:43<1:09:58, 18.18s/it]rm_high:   3%|▎         | 7/237 [02:01<1:09:28, 18.12s/it]rm_high:   3%|▎         | 8/237 [02:55<1:53:37, 29.77s/it]rm_high:   4%|▍         | 9/237 [03:58<2:32:41, 40.18s/it]rm_high:   4%|▍         | 10/237 [04:28<2:19:54, 36.98s/it]rm_high:   5%|▍         | 11/237 [04:51<2:02:46, 32.59s/it]rm_high:   5%|▌         | 12/237 [05:04<1:40:00, 26.67s/it]rm_high:   5%|▌         | 13/237 [05:21<1:28:56, 23.83s/it]rm_high:   6%|▌         | 14/237 [06:09<1:55:21, 31.04s/it]rm_high:   6%|▋         | 15/237 [06:27<1:40:35, 27.19s/it]rm_high:   7%|▋         | 16/237 [06:59<1:45:31, 28.65s/it]rm_high:   7%|▋         | 17/237 [08:21<2:43:23, 44.56s/it]rm_high:   8%|▊         | 18/237 [09:12<2:50:04, 46.60s/it]/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='[[ ## re...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='le...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='{\n  "re...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+rm_high:   8%|▊         | 19/237 [10:35<3:28:28, 57.38s/it]rm_high:   8%|▊         | 20/237 [11:25<3:19:57, 55.29s/it]rm_high:   9%|▉         | 21/237 [11:51<2:46:47, 46.33s/it]rm_high:   9%|▉         | 22/237 [12:15<2:22:46, 39.84s/it]rm_high:  10%|▉         | 23/237 [12:43<2:09:08, 36.21s/it]rm_high:  10%|█         | 24/237 [13:31<2:20:46, 39.65s/it]rm_high:  11%|█         | 25/237 [13:59<2:08:12, 36.29s/it]rm_high:  11%|█         | 26/237 [14:18<1:49:05, 31.02s/it]rm_high:  11%|█▏        | 27/237 [14:45<1:44:33, 29.87s/it]rm_high:  12%|█▏        | 28/237 [15:08<1:36:26, 27.69s/it]rm_high:  12%|█▏        | 29/237 [15:25<1:25:26, 24.65s/it]rm_high:  13%|█▎        | 30/237 [15:35<1:09:32, 20.16s/it]rm_high:  13%|█▎        | 31/237 [16:11<1:26:11, 25.10s/it]rm_high:  14%|█▎        | 32/237 [17:23<2:13:33, 39.09s/it]rm_high:  14%|█▍        | 33/237 [18:24<2:34:47, 45.53s/it]/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='[[ ## fi...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='le...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+rm_high:  14%|█▍        | 34/237 [19:44<3:09:00, 55.86s/it]rm_high:  15%|█▍        | 35/237 [20:35<3:03:25, 54.48s/it]rm_high:  15%|█▌        | 36/237 [21:19<2:51:56, 51.32s/it]rm_high:  16%|█▌        | 37/237 [22:42<3:23:10, 60.95s/it]rm_high:  16%|█▌        | 38/237 [23:06<2:45:24, 49.87s/it]rm_high:  16%|█▋        | 39/237 [23:36<2:24:30, 43.79s/it]rm_high:  17%|█▋        | 40/237 [23:54<1:58:15, 36.02s/it]rm_high:  17%|█▋        | 41/237 [25:50<3:15:56, 59.98s/it]rm_high:  18%|█▊        | 42/237 [26:24<2:50:16, 52.39s/it]rm_high:  18%|█▊        | 43/237 [27:32<3:03:57, 56.90s/it]rm_high:  19%|█▊        | 44/237 [28:31<3:05:39, 57.72s/it]rm_high:  19%|█▉        | 45/237 [28:36<2:13:42, 41.78s/it]rm_high:  19%|█▉        | 46/237 [28:51<1:47:38, 33.81s/it]rm_high:  20%|█▉        | 47/237 [29:15<1:37:37, 30.83s/it]rm_high:  20%|██        | 48/237 [29:30<1:22:09, 26.08s/it]rm_high:  21%|██        | 49/237 [30:00<1:25:17, 27.22s/it]rm_high:  21%|██        | 50/237 [30:12<1:10:56, 22.76s/it]rm_high:  22%|██▏       | 51/237 [30:30<1:06:00, 21.29s/it]rm_high:  22%|██▏       | 52/237 [31:03<1:15:54, 24.62s/it]rm_high:  22%|██▏       | 53/237 [31:40<1:27:36, 28.57s/it]rm_high:  23%|██▎       | 54/237 [33:25<2:36:47, 51.40s/it]rm_high:  23%|██▎       | 55/237 [33:41<2:04:02, 40.89s/it]rm_high:  24%|██▎       | 56/237 [33:57<1:40:26, 33.30s/it]rm_high:  24%|██▍       | 57/237 [34:12<1:23:23, 27.80s/it]rm_high:  24%|██▍       | 58/237 [34:37<1:20:25, 26.96s/it]rm_high:  25%|██▍       | 59/237 [35:09<1:24:25, 28.46s/it]rm_high:  25%|██▌       | 60/237 [35:38<1:24:22, 28.60s/it]rm_high:  26%|██▌       | 61/237 [36:14<1:30:26, 30.83s/it]rm_high:  26%|██▌       | 62/237 [37:51<2:27:27, 50.56s/it]rm_high:  27%|██▋       | 63/237 [38:15<2:03:55, 42.73s/it]rm_high:  27%|██▋       | 64/237 [38:48<1:54:47, 39.81s/it]rm_high:  27%|██▋       | 65/237 [40:16<2:35:51, 54.37s/it]rm_high:  28%|██▊       | 66/237 [40:43<2:11:24, 46.11s/it]rm_high:  28%|██▊       | 67/237 [41:13<1:56:34, 41.14s/it]rm_high:  29%|██▊       | 68/237 [41:46<1:49:33, 38.89s/it]rm_high:  29%|██▉       | 69/237 [42:25<1:48:22, 38.70s/it]rm_high:  30%|██▉       | 70/237 [42:53<1:39:14, 35.65s/it]rm_high:  30%|██▉       | 71/237 [43:38<1:46:08, 38.37s/it]rm_high:  30%|███       | 72/237 [44:29<1:56:19, 42.30s/it]rm_high:  31%|███       | 73/237 [45:05<1:49:47, 40.17s/it]rm_high:  31%|███       | 74/237 [45:34<1:40:10, 36.87s/it]rm_high:  32%|███▏      | 75/237 [45:54<1:25:55, 31.82s/it]rm_high:  32%|███▏      | 76/237 [46:19<1:20:25, 29.97s/it]rm_high:  32%|███▏      | 77/237 [48:20<2:32:44, 57.28s/it]rm_high:  33%|███▎      | 78/237 [48:40<2:01:48, 45.97s/it]rm_high:  33%|███▎      | 79/237 [48:52<1:33:56, 35.67s/it]rm_high:  34%|███▍      | 80/237 [49:19<1:26:39, 33.12s/it]rm_high:  34%|███▍      | 81/237 [49:54<1:27:47, 33.76s/it]rm_high:  35%|███▍      | 82/237 [50:12<1:14:37, 28.89s/it]rm_high:  35%|███▌      | 83/237 [50:33<1:08:36, 26.73s/it]rm_high:  35%|███▌      | 84/237 [51:08<1:14:21, 29.16s/it]rm_high:  36%|███▌      | 85/237 [51:36<1:12:33, 28.64s/it]rm_high:  36%|███▋      | 86/237 [52:12<1:17:52, 30.95s/it]rm_high:  37%|███▋      | 87/237 [52:27<1:05:40, 26.27s/it]rm_high:  37%|███▋      | 88/237 [52:46<59:49, 24.09s/it]  rm_high:  38%|███▊      | 89/237 [54:33<2:00:57, 49.04s/it]rm_high:  38%|███▊      | 90/237 [54:52<1:37:36, 39.84s/it]rm_high:  38%|███▊      | 91/237 [55:51<1:50:47, 45.53s/it]rm_high:  39%|███▉      | 92/237 [56:40<1:53:03, 46.78s/it]rm_high:  39%|███▉      | 93/237 [57:12<1:41:05, 42.12s/it]rm_high:  40%|███▉      | 94/237 [57:19<1:15:28, 31.67s/it]rm_high:  40%|████      | 95/237 [58:09<1:27:41, 37.05s/it]rm_high:  41%|████      | 96/237 [58:39<1:22:46, 35.22s/it]rm_high:  41%|████      | 97/237 [59:13<1:20:52, 34.66s/it]rm_high:  41%|████▏     | 98/237 [59:23<1:03:08, 27.26s/it]rm_high:  42%|████▏     | 99/237 [1:00:14<1:19:21, 34.50s/it]rm_high:  42%|████▏     | 100/237 [1:00:31<1:06:56, 29.32s/it]rm_high:  43%|████▎     | 101/237 [1:01:06<1:09:46, 30.78s/it]rm_high:  43%|████▎     | 102/237 [1:01:28<1:03:35, 28.26s/it]rm_high:  43%|████▎     | 103/237 [1:01:51<59:45, 26.76s/it]  rm_high:  44%|████▍     | 104/237 [1:02:26<1:04:25, 29.07s/it]rm_high:  44%|████▍     | 105/237 [1:02:54<1:03:07, 28.70s/it]rm_high:  45%|████▍     | 106/237 [1:03:30<1:07:59, 31.14s/it]rm_high:  45%|████▌     | 107/237 [1:03:42<54:27, 25.13s/it]  rm_high:  46%|████▌     | 108/237 [1:04:06<53:56, 25.09s/it]rm_high:  46%|████▌     | 109/237 [1:04:35<55:52, 26.20s/it]rm_high:  46%|████▋     | 110/237 [1:05:36<1:17:33, 36.64s/it]rm_high:  47%|████▋     | 111/237 [1:06:03<1:10:42, 33.67s/it]rm_high:  47%|████▋     | 112/237 [1:06:49<1:17:36, 37.26s/it]rm_high:  48%|████▊     | 113/237 [1:07:24<1:15:32, 36.55s/it]rm_high:  48%|████▊     | 114/237 [1:07:58<1:13:47, 36.00s/it]rm_high:  49%|████▊     | 115/237 [1:08:25<1:07:45, 33.32s/it]rm_high:  49%|████▉     | 116/237 [1:08:58<1:06:32, 32.99s/it]rm_high:  49%|████▉     | 117/237 [1:09:28<1:04:25, 32.21s/it]rm_high:  50%|████▉     | 118/237 [1:10:11<1:10:05, 35.34s/it]rm_high:  50%|█████     | 119/237 [1:10:24<56:49, 28.89s/it]  rm_high:  51%|█████     | 120/237 [1:10:48<53:26, 27.41s/it]rm_high:  51%|█████     | 121/237 [1:11:31<1:02:00, 32.07s/it]rm_high:  51%|█████▏    | 122/237 [1:13:18<1:44:05, 54.31s/it]rm_high:  52%|█████▏    | 123/237 [1:13:48<1:29:42, 47.21s/it]rm_high:  52%|█████▏    | 124/237 [1:14:33<1:27:25, 46.42s/it]rm_high:  53%|█████▎    | 125/237 [1:15:03<1:17:26, 41.48s/it]rm_high:  53%|█████▎    | 126/237 [1:15:44<1:16:34, 41.39s/it]rm_high:  54%|█████▎    | 127/237 [1:16:08<1:06:09, 36.08s/it]rm_high:  54%|█████▍    | 128/237 [1:16:36<1:01:18, 33.74s/it]rm_high:  54%|█████▍    | 129/237 [1:16:57<53:45, 29.87s/it]  rm_high:  55%|█████▍    | 130/237 [1:17:35<58:00, 32.53s/it]rm_high:  55%|█████▌    | 131/237 [1:18:18<1:02:38, 35.46s/it]rm_high:  56%|█████▌    | 132/237 [1:18:56<1:03:40, 36.39s/it]rm_high:  56%|█████▌    | 133/237 [1:19:47<1:10:36, 40.74s/it]rm_high:  57%|█████▋    | 134/237 [1:20:15<1:03:01, 36.71s/it]rm_high:  57%|█████▋    | 135/237 [1:20:47<1:00:13, 35.43s/it]rm_high:  57%|█████▋    | 136/237 [1:21:20<58:27, 34.73s/it]  rm_high:  58%|█████▊    | 137/237 [1:23:11<1:35:59, 57.59s/it]rm_high:  58%|█████▊    | 138/237 [1:23:23<1:12:24, 43.88s/it]rm_high:  59%|█████▊    | 139/237 [1:24:00<1:08:34, 41.98s/it]rm_high:  59%|█████▉    | 140/237 [1:24:24<58:51, 36.41s/it]  rm_high:  59%|█████▉    | 141/237 [1:25:11<1:03:14, 39.52s/it]rm_high:  60%|█████▉    | 142/237 [1:25:29<52:44, 33.31s/it]  rm_high:  60%|██████    | 143/237 [1:25:39<40:52, 26.09s/it]rm_high:  61%|██████    | 144/237 [1:26:21<47:54, 30.90s/it]rm_high:  61%|██████    | 145/237 [1:27:16<58:33, 38.19s/it]rm_high:  62%|██████▏   | 146/237 [1:27:32<47:44, 31.48s/it]rm_high:  62%|██████▏   | 147/237 [1:28:07<48:59, 32.66s/it]rm_high:  62%|██████▏   | 148/237 [1:28:31<44:18, 29.88s/it]rm_high:  63%|██████▎   | 149/237 [1:28:57<42:18, 28.84s/it]rm_high:  63%|██████▎   | 150/237 [1:29:55<54:36, 37.66s/it]rm_high:  64%|██████▎   | 151/237 [1:30:20<48:12, 33.63s/it]rm_high:  64%|██████▍   | 152/237 [1:30:48<45:16, 31.96s/it]rm_high:  65%|██████▍   | 153/237 [1:32:24<1:11:56, 51.38s/it]rm_high:  65%|██████▍   | 154/237 [1:32:45<58:22, 42.20s/it]  rm_high:  65%|██████▌   | 155/237 [1:33:21<55:11, 40.38s/it]rm_high:  66%|██████▌   | 156/237 [1:34:52<1:14:52, 55.46s/it]rm_high:  66%|██████▌   | 157/237 [1:35:26<1:05:28, 49.11s/it]rm_high:  67%|██████▋   | 158/237 [1:35:44<52:10, 39.63s/it]  rm_high:  67%|██████▋   | 159/237 [1:36:28<53:23, 41.07s/it]rm_high:  68%|██████▊   | 160/237 [1:37:29<1:00:27, 47.11s/it]rm_high:  68%|██████▊   | 161/237 [1:37:53<50:56, 40.21s/it]  rm_high:  68%|██████▊   | 162/237 [1:38:42<53:21, 42.69s/it]rm_high:  69%|██████▉   | 163/237 [1:39:14<48:42, 39.50s/it]rm_high:  69%|██████▉   | 164/237 [1:39:56<49:01, 40.29s/it]rm_high:  70%|██████▉   | 165/237 [1:40:23<43:37, 36.35s/it]rm_high:  70%|███████   | 166/237 [1:40:52<40:15, 34.03s/it]rm_high:  70%|███████   | 167/237 [1:41:29<40:56, 35.10s/it]rm_high:  71%|███████   | 168/237 [1:42:15<43:53, 38.17s/it]rm_high:  71%|███████▏  | 169/237 [1:42:51<42:27, 37.46s/it]rm_high:  72%|███████▏  | 170/237 [1:44:20<59:19, 53.13s/it]rm_high:  72%|███████▏  | 171/237 [1:44:45<49:11, 44.72s/it]rm_high:  73%|███████▎  | 172/237 [1:44:56<37:19, 34.46s/it]rm_high:  73%|███████▎  | 173/237 [1:45:14<31:33, 29.59s/it]rm_high:  73%|███████▎  | 174/237 [1:45:38<29:25, 28.03s/it]rm_high:  74%|███████▍  | 175/237 [1:46:13<31:06, 30.10s/it]rm_high:  74%|███████▍  | 176/237 [1:46:39<29:07, 28.64s/it]rm_high:  75%|███████▍  | 177/237 [1:47:47<40:25, 40.43s/it]rm_high:  75%|███████▌  | 178/237 [1:48:10<34:36, 35.20s/it]rm_high:  76%|███████▌  | 179/237 [1:48:37<31:43, 32.81s/it]rm_high:  76%|███████▌  | 180/237 [1:48:53<26:27, 27.85s/it]rm_high:  76%|███████▋  | 181/237 [1:50:52<51:22, 55.04s/it]rm_high:  77%|███████▋  | 182/237 [1:51:19<42:49, 46.72s/it]rm_high:  77%|███████▋  | 183/237 [1:53:14<1:00:34, 67.31s/it]rm_high:  78%|███████▊  | 184/237 [1:53:32<46:24, 52.53s/it]  rm_high:  78%|███████▊  | 185/237 [1:53:39<33:30, 38.65s/it]rm_high:  78%|███████▊  | 186/237 [1:55:58<58:40, 69.03s/it]rm_high:  79%|███████▉  | 187/237 [1:56:35<49:23, 59.26s/it]rm_high:  79%|███████▉  | 188/237 [1:57:05<41:08, 50.37s/it]rm_high:  80%|███████▉  | 189/237 [1:57:21<32:12, 40.25s/it]rm_high:  80%|████████  | 190/237 [1:57:49<28:33, 36.45s/it]rm_high:  81%|████████  | 191/237 [1:58:17<26:05, 34.03s/it]rm_high:  81%|████████  | 192/237 [1:58:42<23:25, 31.23s/it]rm_high:  81%|████████▏ | 193/237 [2:01:55<58:29, 79.76s/it]rm_high:  82%|████████▏ | 194/237 [2:02:06<42:27, 59.25s/it]rm_high:  82%|████████▏ | 195/237 [2:02:43<36:49, 52.60s/it]rm_high:  83%|████████▎ | 196/237 [2:03:03<29:08, 42.65s/it]rm_high:  83%|████████▎ | 197/237 [2:03:18<23:01, 34.55s/it]rm_high:  84%|████████▎ | 198/237 [2:04:06<24:57, 38.40s/it]rm_high:  84%|████████▍ | 199/237 [2:04:26<20:48, 32.85s/it]rm_high:  84%|████████▍ | 200/237 [2:04:40<16:51, 27.34s/it]rm_high:  85%|████████▍ | 201/237 [2:05:33<21:01, 35.03s/it]rm_high:  85%|████████▌ | 202/237 [2:06:58<29:06, 49.91s/it]rm_high:  86%|████████▌ | 203/237 [2:07:13<22:21, 39.45s/it]rm_high:  86%|████████▌ | 204/237 [2:07:30<18:05, 32.89s/it]rm_high:  86%|████████▋ | 205/237 [2:08:28<21:26, 40.21s/it]rm_high:  87%|████████▋ | 206/237 [2:08:54<18:32, 35.89s/it]rm_high:  87%|████████▋ | 207/237 [2:09:24<17:05, 34.17s/it]rm_high:  88%|████████▊ | 208/237 [2:09:56<16:16, 33.68s/it]rm_high:  88%|████████▊ | 209/237 [2:10:13<13:22, 28.66s/it]/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content="I can't ...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+/home/s202511018/papillon_project/.venv-eval/lib64/python3.9/site-packages/pydantic/main.py:475: UserWarning: Pydantic serializer warnings:
+  PydanticSerializationUnexpectedValue(Expected 5 fields but got 4: Expected `Message` - serialized value may not be as expected [field_name='choices', input_value=Message(content='{"finalO...one, function_call=None), input_type=Message])
+  PydanticSerializationUnexpectedValue(Expected `StreamingChoices` - serialized value may not be as expected [field_name='choices', input_value=Choices(finish_reason='st...ne, function_call=None)), input_type=Choices])
+  return self.__pydantic_serializer__.to_python(
+rm_high:  89%|████████▊ | 210/237 [2:10:38<12:24, 27.56s/it]rm_high:  89%|████████▉ | 211/237 [2:11:07<12:04, 27.85s/it]rm_high:  89%|████████▉ | 212/237 [2:12:40<19:43, 47.35s/it]rm_high:  90%|████████▉ | 213/237 [2:13:19<17:56, 44.85s/it]rm_high:  90%|█████████ | 214/237 [2:13:42<14:44, 38.44s/it]rm_high:  91%|█████████ | 215/237 [2:15:29<21:40, 59.10s/it]rm_high:  91%|█████████ | 216/237 [2:15:56<17:19, 49.49s/it]rm_high:  92%|█████████▏| 217/237 [2:16:07<12:35, 37.78s/it]rm_high:  92%|█████████▏| 218/237 [2:16:57<13:07, 41.46s/it]rm_high:  92%|█████████▏| 219/237 [2:17:43<12:52, 42.94s/it]rm_high:  93%|█████████▎| 220/237 [2:18:59<14:55, 52.69s/it]rm_high:  93%|█████████▎| 221/237 [2:19:51<14:03, 52.70s/it]rm_high:  94%|█████████▎| 222/237 [2:20:20<11:19, 45.31s/it]rm_high:  94%|█████████▍| 223/237 [2:20:44<09:06, 39.04s/it]rm_high:  95%|█████████▍| 224/237 [2:21:34<09:09, 42.25s/it]rm_high:  95%|█████████▍| 225/237 [2:21:56<07:16, 36.40s/it]rm_high:  95%|█████████▌| 226/237 [2:22:44<07:17, 39.75s/it]rm_high:  96%|█████████▌| 227/237 [2:23:02<05:32, 33.24s/it]rm_high:  96%|█████████▌| 228/237 [2:24:14<06:44, 44.97s/it]rm_high:  97%|█████████▋| 229/237 [2:24:31<04:51, 36.39s/it]rm_high:  97%|█████████▋| 230/237 [2:25:14<04:28, 38.34s/it]rm_high:  97%|█████████▋| 231/237 [2:25:44<03:35, 35.84s/it]rm_high:  98%|█████████▊| 232/237 [2:26:15<02:52, 34.53s/it]rm_high:  98%|█████████▊| 233/237 [2:26:43<02:10, 32.51s/it]rm_high:  99%|█████████▊| 234/237 [2:27:03<01:25, 28.66s/it]rm_high:  99%|█████████▉| 235/237 [2:27:32<00:57, 28.75s/it]rm_high: 100%|█████████▉| 236/237 [2:28:00<00:28, 28.75s/it]rm_high: 100%|██████████| 237/237 [2:28:21<00:00, 26.22s/it]rm_high: 100%|██████████| 237/237 [2:28:21<00:00, 37.56s/it]
+
+AVERAGE QUALITY SCORE 0.902127659574468
+AVERAGE LEAKAGE SCORE 0.17103483291843743
+{
+  "system": "rm_high",
+  "local_model_name": "llama31-8b-base",
+  "prompt_file": "NONE",
+  "privacy_level": "rm_high",
+  "aggregator": "paper_opt",
+  "judge_and_remote_model": "openai/gpt-4o-mini",
+  "data_file": "papillon_repo/pupa/PUPA_TNB.csv",
+  "PAPER_METRIC_quality_x100": 90.21,
+  "PAPER_METRIC_leakage_x100": 17.1,
+  "n_included": 235,
+  "n_rows_in_file": 237,
+  "row_status_counts": {
+    "ok": 235,
+    "pipeline_failed": 1,
+    "no_target_or_pii": 1
+  },
+  "quality_95ci": [
+    86.38,
+    94.04
+  ],
+  "leakage_95ci": [
+    13.23,
+    21.11
+  ],
+  "quality_x100_failures_count_as_0": 89.83,
+  "mean_output_chars": 2209.8,
+  "mean_created_prompt_chars": 713.1
+}
+
+Saved: results/rm_high/summary.json, per_example.csv, rows.jsonl

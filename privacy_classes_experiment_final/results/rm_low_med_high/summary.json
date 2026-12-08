@@ -1,0 +1,28 @@
+{
+  "system": "rm_low_med_high",
+  "local_model_name": "llama31-8b-base",
+  "prompt_file": "NONE",
+  "privacy_level": "rm_low_med_high",
+  "aggregator": "paper_opt",
+  "judge_and_remote_model": "openai/gpt-4o-mini",
+  "data_file": "papillon_repo/pupa/PUPA_TNB.csv",
+  "PAPER_METRIC_quality_x100": 88.56,
+  "PAPER_METRIC_leakage_x100": 2.07,
+  "n_included": 236,
+  "n_rows_in_file": 237,
+  "row_status_counts": {
+    "ok": 236,
+    "no_target_or_pii": 1
+  },
+  "quality_95ci": [
+    84.32,
+    92.37
+  ],
+  "leakage_95ci": [
+    0.67,
+    3.83
+  ],
+  "quality_x100_failures_count_as_0": 88.56,
+  "mean_output_chars": 2537.5,
+  "mean_created_prompt_chars": 249.9
+}

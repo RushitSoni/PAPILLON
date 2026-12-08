@@ -1,0 +1,36 @@
+[sinfo] rtx6000-fullgpu up 1 idle
+[2026-11-19 12:15:31] setup OK: venv=/home/s202511018/papillon_project/.venv-eval model=/home/s202511018/papillon/models/Llama-3.1-8B-Instruct systems=rm_high rm_med_high aggregator=paper_opt budget=21600s out=results
+[2026-11-19 12:15:31] submitted server job 1045 (rtx6000-fullgpu, time limit 6:30:00)
+[2026-11-19 12:15:46] server running on gpunode1; waiting for the model to load
+[2026-11-19 12:16:06] server ready: http://gpunode1:8000  model=llama31-8b-base
+[2026-11-19 12:16:06] eval clock started: stops automatically at 2026-11-19 18:16:06 (21600s)
+[2026-11-19 12:16:06] starting rm_high (parallel)
+[2026-11-19 12:16:06] starting rm_med_high (parallel)
+[2026-11-19 14:44:29] rm_high: FINISHED (237 rows logged)
+[2026-11-19 14:44:29] rm_med_high: FINISHED (237 rows logged)
+[2026-11-19 14:44:29] running the trade-off analysis
+[2026-11-19 14:44:30] analysis written to results/analysis/
+[2026-11-19 14:44:30] ALL DONE
+[2026-11-19 14:44:30] cancelling server job 1045
+[sinfo] rtx6000-fullgpu up 1 down
+[2026-11-19 15:05:26] setup OK: venv=/home/s202511018/papillon_project/.venv-eval model=/home/s202511018/papillon/models/Llama-3.1-8B-Instruct systems=rm_low_med_high aggregator=paper_opt budget=21600s out=results
+[2026-11-19 15:05:26] submitted server job 1059 (rtx6000-fullgpu, time limit 6:30:00)
+[2026-11-19 18:05:33] GPU job still queued after 180 min - giving up (progress saved)
+[2026-11-19 18:05:33] cancelling server job 1059
+[sinfo] rtx6000-fullgpu up 1 down
+[2026-11-19 19:46:27] setup OK: venv=/home/s202511018/papillon_project/.venv-eval model=/home/s202511018/papillon/models/Llama-3.1-8B-Instruct systems=rm_low_med_high aggregator=paper_opt budget=21600s out=results
+[2026-11-19 19:46:27] submitted server job 1254 (rtx6000-fullgpu, time limit 6:30:00)
+[2026-11-19 22:46:34] GPU job still queued after 180 min - giving up (progress saved)
+[2026-11-19 22:46:34] cancelling server job 1254
+[sinfo] rtx6000-fullgpu up 1 idle
+[2026-11-20 12:53:13] setup OK: venv=/home/s202511018/papillon_project/.venv-eval model=/home/s202511018/papillon/models/Llama-3.1-8B-Instruct systems=rm_low_med_high aggregator=paper_opt budget=21600s out=results
+[2026-11-20 12:53:13] submitted server job 1313 (rtx6000-fullgpu, time limit 6:30:00)
+[2026-11-20 12:53:28] server running on gpunode1; waiting for the model to load
+[2026-11-20 12:53:48] server ready: http://gpunode1:8000  model=llama31-8b-base
+[2026-11-20 12:53:48] eval clock started: stops automatically at 2026-11-20 18:53:48 (21600s)
+[2026-11-20 12:53:48] starting rm_low_med_high (parallel)
+[2026-11-20 13:21:03] rm_low_med_high: FINISHED (304 rows logged)
+[2026-11-20 13:21:03] running the trade-off analysis
+[2026-11-20 13:21:04] analysis written to results/analysis/
+[2026-11-20 13:21:04] ALL DONE
+[2026-11-20 13:21:04] cancelling server job 1313
